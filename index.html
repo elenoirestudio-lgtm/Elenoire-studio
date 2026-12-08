@@ -1,0 +1,2037 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elenoire Studio — Your Vision, Our Design.</title>
+  <meta name="description" content="Elenoire Studio is a luxury creative design studio specializing in bespoke logo design, wedding & event invitations, business & thank-you cards, and editorial menus." />
+
+  <!-- Google Fonts: Editorial Serif, Modern Sans & Armenian Support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+Armenian:wght@300;400;500;600&family=Noto+Serif+Armenian:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#111111',
+            charcoal: '#1C1B19',
+            beige: '#EAE3D9',
+            ivory: '#FAF8F5',
+            champagne: '#C6A87C',
+            champagneDark: '#A8895B',
+            taupe: '#7A7267',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', '"Noto Serif Armenian"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Armenian"', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            'luxury': '0 24px 60px -15px rgba(17, 17, 17, 0.08)',
+            'gold': '0 18px 45px -12px rgba(198, 168, 124, 0.28)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --obsidian: #111111;
+      --beige: #EAE3D9;
+      --ivory: #FAF8F5;
+      --champagne: #C6A87C;
+      --taupe: #7A7267;
+    }
+
+    body {
+      background-color: var(--ivory);
+      color: var(--obsidian);
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Armenian', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Armenian typography subtle balance */
+    html[lang="hy"] .font-serif {
+      font-family: 'Noto Serif Armenian', 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.01em;
+    }
+
+    /* Hairline editorial borders */
+    .hairline {
+      border-color: rgba(17, 17, 17, 0.1);
+    }
+    .hairline-light {
+      border-color: rgba(250, 248, 245, 0.14);
+    }
+
+    /* Scroll reveal transitions */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.12s; }
+    .reveal-delay-2 { transition-delay: 0.24s; }
+    .reveal-delay-3 { transition-delay: 0.36s; }
+
+    /* Champagne metallic foil shimmer */
+    .foil-gradient {
+      background: linear-gradient(135deg, #D8BE96 0%, #B89664 45%, #E4CFAF 75%, #A68452 100%);
+    }
+    .foil-text {
+      background: linear-gradient(135deg, #C6A87C 0%, #9F7F50 50%, #D4B98E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Subtle hover elevation for luxury cards */
+    .studio-card {
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.45s ease;
+    }
+    .studio-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 26px 55px -16px rgba(17, 17, 17, 0.1);
+      border-color: rgba(198, 168, 124, 0.65);
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF8F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C6A87C;
+      border-radius: 9999px;
+    }
+
+    /* Price editable pulse indicator */
+    .price-editable-active {
+      outline: 1.5px dashed #C6A87C;
+      outline-offset: 6px;
+      border-radius: 8px;
+      cursor: text;
+      background-color: rgba(198, 168, 124, 0.08);
+    }
+  </style>
+</head>
+<body class="selection:bg-champagne selection:text-obsidian">
+
+  <!-- ==================== STICKY NAVIGATION ==================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-ivory/85 backdrop-blur-md border-b hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between">
+      <!-- Brand Monogram & Wordmark -->
+      <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-10 h-10 rounded-full border border-obsidian/20 bg-obsidian text-ivory flex items-center justify-center transition-transform duration-500 group-hover:scale-105">
+          <!-- Bespoke Geometric Monogram SVG -->
+          <svg class="w-5 h-5 text-champagne" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="4" y="4" width="24" height="24" rx="12" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M11 10.5H21M11 16H19M11 21.5H21M11 10.5V21.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="21.5" cy="16" r="1.2" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-serif text-xl sm:text-2xl tracking-[0.14em] uppercase font-medium text-obsidian leading-none">Elenoire</span>
+          <span class="text-[10px] tracking-[0.34em] uppercase text-taupe mt-1">Studio</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-8 text-[13px] tracking-[0.08em] uppercase font-medium text-obsidian/80">
+        <a href="#home" data-i18n="nav.home" class="hover:text-champagneDark transition-colors py-1">Home</a>
+        <a href="#about" data-i18n="nav.about" class="hover:text-champagneDark transition-colors py-1">About</a>
+        <a href="#services" data-i18n="nav.services" class="hover:text-champagneDark transition-colors py-1">Services</a>
+        <a href="#portfolio" data-i18n="nav.portfolio" class="hover:text-champagneDark transition-colors py-1">Portfolio</a>
+        <a href="#pricing" data-i18n="nav.pricing" class="hover:text-champagneDark transition-colors py-1">Pricing</a>
+        <a href="#contact" data-i18n="nav.contact" class="hover:text-champagneDark transition-colors py-1">Contact</a>
+      </nav>
+
+      <!-- Right Controls: Language Switcher + Order CTA + Mobile Menu -->
+      <div class="flex items-center gap-3 sm:gap-4">
+        <!-- Bilingual Toggle (EN | ՀԱՅ) -->
+        <div class="inline-flex items-center rounded-full border hairline bg-beige/60 p-1" role="group" aria-label="Language Switcher">
+          <button type="button" id="lang-en" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-full text-xs font-medium tracking-wider transition-all bg-obsidian text-ivory">
+            EN
+          </button>
+          <button type="button" id="lang-hy" onclick="setLanguage('hy')" class="px-2.5 py-1 rounded-full text-xs font-medium tracking-wider transition-all text-obsidian/70 hover:text-obsidian">
+            ՀԱՅ
+          </button>
+        </div>
+
+        <!-- Primary Nav CTA -->
+        <a href="#order" data-i18n="nav.orderBtn" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.14em] font-medium hover:bg-champagne hover:text-obsidian transition-all duration-300 shadow-sm">
+          Order Now
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-full border hairline text-obsidian hover:bg-beige/60 transition-colors">
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7h16M4 12h16M10 17h10" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-ivory border-b hairline px-6 pt-4 pb-8 space-y-4">
+      <div class="flex flex-col space-y-3 text-sm uppercase tracking-[0.12em] font-medium">
+        <a href="#home" data-i18n="nav.home" class="mobile-link py-2 border-b hairline">Home</a>
+        <a href="#about" data-i18n="nav.about" class="mobile-link py-2 border-b hairline">About</a>
+        <a href="#services" data-i18n="nav.services" class="mobile-link py-2 border-b hairline">Services</a>
+        <a href="#portfolio" data-i18n="nav.portfolio" class="mobile-link py-2 border-b hairline">Portfolio</a>
+        <a href="#pricing" data-i18n="nav.pricing" class="mobile-link py-2 border-b hairline">Pricing</a>
+        <a href="#contact" data-i18n="nav.contact" class="mobile-link py-2">Contact</a>
+      </div>
+      <div class="pt-2 flex flex-col sm:flex-row gap-3">
+        <a href="#order" data-i18n="nav.orderBtn" class="mobile-link w-full text-center py-3.5 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.15em] font-medium">
+          Order Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 1. HOME / HERO SECTION ==================== -->
+  <section id="home" class="relative pt-28 pb-16 lg:pt-36 lg:pb-24 overflow-hidden">
+    <!-- Subtle Ambient Radial Glow -->
+    <div class="pointer-events-none absolute -top-24 right-0 w-[520px] h-[520px] rounded-full bg-champagne/15 blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-10 -left-24 w-[420px] h-[420px] rounded-full bg-beige/80 blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Editorial Typography & CTAs -->
+        <div class="lg:col-span-7 space-y-7 reveal">
+          <!-- Studio Tagline Pill -->
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-beige/80 border hairline">
+            <span class="w-1.5 h-1.5 rounded-full bg-champagne"></span>
+            <span data-i18n="hero.tagline" class="text-xs uppercase tracking-[0.2em] text-obsidian/80 font-medium">
+              Your Vision, Our Design.
+            </span>
+          </div>
+
+          <!-- Large Editorial Headline -->
+          <h1 class="font-serif text-5xl sm:text-6xl lg:text-[4.35rem] leading-[1.06] font-normal text-obsidian tracking-tight">
+            <span data-i18n="hero.headlineStart">Design That Makes</span>
+            <span class="block italic font-normal foil-text mt-1" data-i18n="hero.headlineAccent">You Stand Out.</span>
+          </h1>
+
+          <!-- Short Studio Introduction -->
+          <p data-i18n="hero.intro" class="text-base sm:text-lg text-taupe leading-relaxed max-w-xl font-light">
+            Elenoire Studio is a boutique creative design atelier specializing in bespoke logos, wedding &amp; VIP invitations, luxury business &amp; thank-you cards, and editorial menus crafted with timeless elegance.
+          </p>
+
+          <!-- Primary & Secondary Action Buttons -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#order" class="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.16em] font-medium hover:bg-champagne hover:text-obsidian transition-all duration-300 shadow-luxury">
+              <span data-i18n="hero.ctaOrder">Order Now</span>
+              <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+            <a href="#contact" data-i18n="hero.ctaContact" class="inline-flex items-center justify-center px-8 py-4 rounded-full border border-obsidian/25 bg-transparent text-obsidian text-xs uppercase tracking-[0.16em] font-medium hover:border-obsidian hover:bg-beige/50 transition-all duration-300">
+              Contact Us
+            </a>
+          </div>
+
+          <!-- Editorial Micro-Trust Row -->
+          <div class="pt-6 border-t hairline grid grid-cols-3 gap-4 max-w-lg">
+            <div>
+              <p class="font-serif text-2xl sm:text-3xl text-obsidian">140+</p>
+              <p data-i18n="hero.stat1" class="text-[11px] uppercase tracking-[0.12em] text-taupe mt-0.5">Brands Crafted</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl sm:text-3xl text-obsidian">100%</p>
+              <p data-i18n="hero.stat2" class="text-[11px] uppercase tracking-[0.12em] text-taupe mt-0.5">Bespoke Artistry</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl sm:text-3xl text-obsidian">4.9★</p>
+              <p data-i18n="hero.stat3" class="text-[11px] uppercase tracking-[0.12em] text-taupe mt-0.5">Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Bespoke Luxury Atelier Showcase Collage -->
+        <div class="lg:col-span-5 reveal reveal-delay-2">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Main Editorial Frame -->
+            <div class="relative rounded-3xl overflow-hidden bg-beige border hairline shadow-luxury aspect-[4/5] p-6 sm:p-8 flex flex-col justify-between">
+              <!-- Background Luxury Paper Texture & Editorial Photo -->
+              <img
+                src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=900&q=80"
+                alt="Luxury minimalist brand aesthetic"
+                onerror="this.style.display='none'"
+                class="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-multiply"
+              />
+              <div class="absolute inset-0 bg-gradient-to-b from-ivory/50 via-transparent to-obsidian/30"></div>
+
+              <!-- Top Atelier Header inside Mockup -->
+              <div class="relative z-10 flex items-center justify-between text-[10px] uppercase tracking-[0.22em] text-obsidian/70">
+                <span>Atelier Collection</span>
+                <span>Est. 2026</span>
+              </div>
+
+              <!-- Centerpiece Floating Luxury Stationery & Gold Foil Card Mockup -->
+              <div class="relative z-10 my-auto py-4 flex flex-col items-center">
+                <!-- Back Ivory Arch Invitation & Menu Card -->
+                <div class="w-64 sm:w-72 rounded-2xl bg-ivory/95 backdrop-blur-sm border border-obsidian/10 p-6 shadow-xl -rotate-3 transition-transform duration-500 hover:rotate-0">
+                  <div class="flex items-center justify-between mb-4">
+                    <span class="text-[9px] uppercase tracking-[0.24em] text-taupe">Invitation &amp; Menu Suite</span>
+                    <div class="flex gap-1">
+                      <span class="w-2.5 h-2.5 rounded-full bg-obsidian"></span>
+                      <span class="w-2.5 h-2.5 rounded-full bg-champagne"></span>
+                      <span class="w-2.5 h-2.5 rounded-full bg-beige border border-obsidian/15"></span>
+                    </div>
+                  </div>
+                  <p class="font-serif italic text-2xl text-obsidian">Anahit &amp; Davit</p>
+                  <p class="text-[11px] text-taupe mt-1 tracking-wide">Private Wedding &amp; Tasting Menu</p>
+                  <div class="mt-5 pt-3 border-t hairline flex justify-between items-center text-[10px] text-taupe uppercase tracking-[0.16em]">
+                    <span>Bespoke Print</span>
+                    <span class="text-obsidian font-medium">Gold Foil &amp; Cotton</span>
+                  </div>
+                </div>
+
+                <!-- Overlapping Obsidian & Champagne Foil Business Card -->
+                <div class="w-64 sm:w-72 rounded-2xl bg-obsidian text-ivory p-6 shadow-2xl border border-champagne/40 -mt-6 ml-8 sm:ml-12 rotate-3 transition-transform duration-500 hover:rotate-0">
+                  <div class="flex items-center justify-between">
+                    <div class="w-8 h-8 rounded-full border border-champagne/60 flex items-center justify-center text-champagne font-serif text-sm">
+                      E
+                    </div>
+                    <span class="text-[9px] uppercase tracking-[0.25em] text-champagne">Logo &amp; Card Craft</span>
+                  </div>
+                  <div class="mt-6">
+                    <p class="font-serif tracking-[0.18em] uppercase text-sm text-champagne">Elenoire Studio</p>
+                    <p class="text-[11px] text-ivory/70 mt-1 font-light">Logos • Invitations • Cards • Menus</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Caption inside Frame -->
+              <div class="relative z-10 flex items-center justify-between bg-ivory/90 backdrop-blur-md rounded-2xl px-4 py-3 border hairline">
+                <div>
+                  <p data-i18n="hero.mockupLabel" class="text-xs font-medium text-obsidian">Signature Print &amp; Logo Suite</p>
+                  <p data-i18n="hero.mockupSub" class="text-[11px] text-taupe">Logos • Invitations • Cards • Menus</p>
+                </div>
+                <a href="#portfolio" class="text-xs uppercase tracking-[0.14em] text-champagneDark font-medium hover:text-obsidian transition-colors">
+                  <span data-i18n="hero.viewWork">Explore</span> →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Portfolio Preview Strip (Below Fold in Home) -->
+      <div class="mt-20 pt-12 border-t hairline reveal">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <p data-i18n="hero.featuredEyebrow" class="text-xs uppercase tracking-[0.22em] text-champagneDark font-medium">Curated Highlights</p>
+            <h2 data-i18n="hero.featuredTitle" class="font-serif text-2xl sm:text-3xl text-obsidian mt-1">Selected Visual Signatures</h2>
+          </div>
+          <a href="#portfolio" data-i18n="hero.featuredLink" class="text-xs uppercase tracking-[0.16em] text-obsidian hover:text-champagneDark transition-colors font-medium">
+            View Full Gallery →
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Featured Item 1: Logo Design -->
+          <div onclick="openPortfolioModal(0)" class="cursor-pointer group rounded-2xl overflow-hidden bg-beige/60 border hairline studio-card">
+            <div class="aspect-[16/10] bg-obsidian relative overflow-hidden p-6 flex items-center justify-center">
+              <div class="text-center transform transition-transform duration-500 group-hover:scale-105">
+                <div class="w-12 h-12 mx-auto rounded-full border border-champagne/60 flex items-center justify-center text-champagne font-serif text-xl mb-3">A</div>
+                <p class="font-serif text-xl tracking-[0.22em] uppercase text-ivory">Aurelia</p>
+                <p class="text-[10px] tracking-[0.3em] uppercase text-champagne mt-1">Haute Couture</p>
+              </div>
+            </div>
+            <div class="p-4 flex items-center justify-between bg-ivory">
+              <div>
+                <h3 class="font-serif text-lg text-obsidian">Aurelia Monogram &amp; Logo</h3>
+                <p data-i18n="filter.logos" class="text-xs text-taupe">Logos</p>
+              </div>
+              <span class="w-8 h-8 rounded-full border hairline flex items-center justify-center text-xs group-hover:bg-obsidian group-hover:text-ivory transition-colors">↗</span>
+            </div>
+          </div>
+
+          <!-- Featured Item 2: Invitations -->
+          <div onclick="openPortfolioModal(1)" class="cursor-pointer group rounded-2xl overflow-hidden bg-beige/60 border hairline studio-card">
+            <div class="aspect-[16/10] bg-[#E3D9CA] relative overflow-hidden p-6 flex items-center justify-center">
+              <div class="w-32 h-32 rounded-t-full bg-ivory shadow-md border border-champagne/50 p-3 flex flex-col items-center justify-center text-center transform transition-transform duration-500 group-hover:scale-105">
+                <span class="text-[7px] uppercase tracking-[0.25em] text-champagneDark">Save The Date</span>
+                <p class="font-serif italic text-lg text-obsidian mt-1">S &amp; D</p>
+                <span class="w-6 h-[1px] bg-champagne my-1"></span>
+                <span class="text-[7px] text-taupe uppercase tracking-widest">Wedding Suite</span>
+              </div>
+            </div>
+            <div class="p-4 flex items-center justify-between bg-ivory">
+              <div>
+                <h3 class="font-serif text-lg text-obsidian">Vespera Wedding Suite</h3>
+                <p data-i18n="filter.invitations" class="text-xs text-taupe">Invitations</p>
+              </div>
+              <span class="w-8 h-8 rounded-full border hairline flex items-center justify-center text-xs group-hover:bg-obsidian group-hover:text-ivory transition-colors">↗</span>
+            </div>
+          </div>
+
+          <!-- Featured Item 3: Menu Design -->
+          <div onclick="openPortfolioModal(3)" class="cursor-pointer group rounded-2xl overflow-hidden bg-beige/60 border hairline studio-card">
+            <div class="aspect-[16/10] bg-[#221F1D] relative overflow-hidden p-6 flex items-center justify-center">
+              <div class="w-36 h-32 rounded-xl bg-ivory border border-champagne/50 p-3.5 flex flex-col justify-between transform transition-transform duration-500 group-hover:scale-105 shadow-lg">
+                <div class="text-center border-b hairline pb-1.5">
+                  <p class="font-serif text-xs tracking-[0.2em] uppercase text-obsidian">L’Atelier Noir</p>
+                  <p class="text-[7px] uppercase tracking-[0.24em] text-champagneDark">Tasting Menu</p>
+                </div>
+                <div class="space-y-1 text-[7px] text-taupe">
+                  <div class="flex justify-between"><span>Truffle Brioche</span><span class="text-obsidian">$18</span></div>
+                  <div class="flex justify-between"><span>Saffron Risotto</span><span class="text-obsidian">$32</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="p-4 flex items-center justify-between bg-ivory">
+              <div>
+                <h3 class="font-serif text-lg text-obsidian">L’Atelier Noir Fine Dining</h3>
+                <p data-i18n="filter.menus" class="text-xs text-taupe">Menus</p>
+              </div>
+              <span class="w-8 h-8 rounded-full border hairline flex items-center justify-center text-xs group-hover:bg-obsidian group-hover:text-ivory transition-colors">↗</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. ABOUT US SECTION ==================== -->
+  <section id="about" class="py-20 lg:py-28 bg-beige/55 border-y hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <!-- Left Visual Architectural Composition -->
+        <div class="lg:col-span-5 reveal">
+          <div class="relative rounded-3xl overflow-hidden bg-obsidian text-ivory p-8 sm:p-10 shadow-luxury">
+            <img
+              src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80"
+              alt="Minimalist luxury creative studio aesthetic"
+              onerror="this.style.display='none'"
+              class="absolute inset-0 w-full h-full object-cover opacity-35"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/70 to-obsidian/30"></div>
+            
+            <div class="relative z-10 space-y-8">
+              <div class="w-12 h-12 rounded-full border border-champagne/50 flex items-center justify-center text-champagne">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" d="M12 3l2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4L12 3z" />
+                </svg>
+              </div>
+
+              <blockquote class="font-serif italic text-2xl sm:text-3xl leading-snug text-ivory">
+                <span data-i18n="about.quote">“True luxury whispers. It lives in balanced proportions, refined typography, and unforgettable first impressions.”</span>
+              </blockquote>
+
+              <div class="pt-4 border-t hairline-light flex items-center justify-between">
+                <div>
+                  <p class="text-xs uppercase tracking-[0.2em] text-champagne font-medium">Elenoire Studio</p>
+                  <p data-i18n="about.role" class="text-xs text-ivory/70 mt-0.5">Creative Direction & Visual Identity</p>
+                </div>
+                <span class="font-serif italic text-lg text-champagne">Your Vision, Our Design.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Editorial Story & Studio Pillars -->
+        <div class="lg:col-span-7 space-y-6 reveal reveal-delay-1">
+          <p data-i18n="about.eyebrow" class="text-xs uppercase tracking-[0.24em] text-champagneDark font-medium">About The Studio</p>
+          <h2 data-i18n="about.title" class="font-serif text-3xl sm:text-4xl lg:text-5xl text-obsidian leading-tight">
+            Where Strategic Clarity Meets Timeless Elegance.
+          </h2>
+          <p data-i18n="about.p1" class="text-base text-taupe leading-relaxed font-light">
+            Elenoire Studio is a boutique creative design house focused exclusively on four signature crafts: bespoke logos, luxury invitations, business &amp; thank-you cards, and editorial menus. We collaborate with discerning brands, restaurants, and event hosts to shape unforgettable tactile and visual impressions.
+          </p>
+          <p data-i18n="about.p2" class="text-base text-taupe leading-relaxed font-light">
+            Every monogram, wedding suite, foil-pressed card, and restaurant menu is designed from scratch—balancing refined typography, noble materials, and editorial restraint so every piece feels truly iconic.
+          </p>
+
+          <!-- Three Pillars Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 pt-4">
+            <div class="p-5 rounded-2xl bg-ivory border hairline">
+              <span class="font-serif text-xl text-champagneDark">01.</span>
+              <h3 data-i18n="about.pillar1Title" class="font-serif text-lg text-obsidian mt-2">Bespoke Craft</h3>
+              <p data-i18n="about.pillar1Desc" class="text-xs text-taupe leading-relaxed mt-1.5">Zero generic templates—every concept is tailored exclusively to your brand story.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-ivory border hairline">
+              <span class="font-serif text-xl text-champagneDark">02.</span>
+              <h3 data-i18n="about.pillar2Title" class="font-serif text-lg text-obsidian mt-2">Refined Aesthetic</h3>
+              <p data-i18n="about.pillar2Desc" class="text-xs text-taupe leading-relaxed mt-1.5">Harmonious palettes, curated typography, and editorial balance that endure trends.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-ivory border hairline">
+              <span class="font-serif text-xl text-champagneDark">03.</span>
+              <h3 data-i18n="about.pillar3Title" class="font-serif text-lg text-obsidian mt-2">Print & Digital Ready</h3>
+              <p data-i18n="about.pillar3Desc" class="text-xs text-taupe leading-relaxed mt-1.5">Delivered in high-resolution vector, print-ready press files, and social formats.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. OUR SERVICES SECTION (4 CORE SPECIALTIES) ==================== -->
+  <section id="services" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <!-- Section Header -->
+      <div class="max-w-2xl mx-auto text-center mb-16 reveal">
+        <p data-i18n="services.eyebrow" class="text-xs uppercase tracking-[0.24em] text-champagneDark font-medium">Our Expertise</p>
+        <h2 data-i18n="services.title" class="font-serif text-3xl sm:text-4xl lg:text-5xl text-obsidian mt-2">
+          Specialized Design Services
+        </h2>
+        <p data-i18n="services.subtitle" class="text-sm sm:text-base text-taupe mt-3 font-light">
+          Dedicated mastery across our four signature disciplines—crafted to elevate brands, celebrations, and hospitality experiences.
+        </p>
+      </div>
+
+      <!-- 4 Core Services Luxury Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- 1. Logo Design -->
+        <div class="rounded-3xl bg-ivory border hairline overflow-hidden flex flex-col justify-between studio-card reveal">
+          <div>
+            <div class="h-56 bg-obsidian relative flex items-center justify-center p-8 overflow-hidden">
+              <div class="flex flex-col items-center">
+                <div class="w-24 h-24 rounded-full border border-champagne/60 flex flex-col items-center justify-center text-champagne shadow-lg">
+                  <span class="font-serif text-3xl tracking-widest">ES</span>
+                  <span class="text-[7px] uppercase tracking-[0.28em] mt-0.5 text-ivory/70">Atelier</span>
+                </div>
+                <p class="font-serif text-sm tracking-[0.28em] uppercase text-ivory/90 mt-3">Elenoire Signature</p>
+              </div>
+              <span class="absolute top-4 right-5 text-xs uppercase tracking-[0.22em] text-champagne/80 font-serif">01</span>
+            </div>
+            <div class="p-7 sm:p-8">
+              <h3 data-i18n="srv.logo.title" class="font-serif text-2xl sm:text-3xl text-obsidian">Logo Design</h3>
+              <p data-i18n="srv.logo.desc" class="text-sm text-taupe leading-relaxed mt-3 font-light">
+                Distinctive wordmarks, custom monograms, and timeless brand emblems engineered for instant recognition across print, packaging, and digital platforms.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 sm:px-8 pb-7 sm:pb-8 pt-2 flex items-center justify-between border-t hairline">
+            <span data-i18n="srv.logo.meta" class="text-[11px] uppercase tracking-[0.16em] text-taupe">Vector • Monogram • Brand Mark</span>
+            <button type="button" onclick="selectServiceAndScroll('Logo Design')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.15em] font-medium hover:bg-champagne hover:text-obsidian transition-colors">
+              <span data-i18n="services.orderThis">Order This</span> →
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. Invitations -->
+        <div class="rounded-3xl bg-ivory border hairline overflow-hidden flex flex-col justify-between studio-card reveal reveal-delay-1">
+          <div>
+            <div class="h-56 bg-[#EAE1D3] relative flex items-center justify-center p-8 overflow-hidden">
+              <div class="relative flex items-center justify-center">
+                <!-- Back Card -->
+                <div class="w-32 h-40 rounded-xl bg-beige border border-obsidian/10 shadow-sm -rotate-12 -mr-6 p-3 flex flex-col justify-end">
+                  <span class="text-[7px] uppercase tracking-[0.2em] text-taupe">RSVP • 2026</span>
+                </div>
+                <!-- Front Arch Invitation -->
+                <div class="w-36 h-44 rounded-t-full bg-ivory border border-champagne/60 shadow-xl rotate-3 p-4 flex flex-col items-center justify-center text-center">
+                  <span class="text-[7px] uppercase tracking-[0.25em] text-champagneDark">Save The Date</span>
+                  <p class="font-serif italic text-xl text-obsidian mt-1.5">A &amp; M</p>
+                  <span class="w-8 h-[1px] bg-champagne my-2"></span>
+                  <span class="text-[7px] tracking-[0.2em] text-taupe uppercase">Wedding &amp; VIP Gala</span>
+                </div>
+              </div>
+              <span class="absolute top-4 right-5 text-xs uppercase tracking-[0.22em] text-obsidian/55 font-serif">02</span>
+            </div>
+            <div class="p-7 sm:p-8">
+              <h3 data-i18n="srv.invites.title" class="font-serif text-2xl sm:text-3xl text-obsidian">Invitations</h3>
+              <p data-i18n="srv.invites.desc" class="text-sm text-taupe leading-relaxed mt-3 font-light">
+                Bespoke wedding suites, luxury event &amp; VIP invitations, RSVP cards, wax-seal monograms, and matching digital invitations crafted for unforgettable celebrations.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 sm:px-8 pb-7 sm:pb-8 pt-2 flex items-center justify-between border-t hairline">
+            <span data-i18n="srv.invites.meta" class="text-[11px] uppercase tracking-[0.16em] text-taupe">Wedding • Event • VIP • Digital</span>
+            <button type="button" onclick="selectServiceAndScroll('Invitations')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.15em] font-medium hover:bg-champagne hover:text-obsidian transition-colors">
+              <span data-i18n="services.orderThis">Order This</span> →
+            </button>
+          </div>
+        </div>
+
+        <!-- 3. Business & Thank You Cards -->
+        <div class="rounded-3xl bg-ivory border hairline overflow-hidden flex flex-col justify-between studio-card reveal">
+          <div>
+            <div class="h-56 bg-beige relative flex items-center justify-center p-8 overflow-hidden">
+              <div class="relative w-56 h-32">
+                <!-- Ivory Thank You Card -->
+                <div class="absolute inset-0 bg-ivory rounded-2xl border border-obsidian/10 shadow-md -rotate-6 p-4 flex flex-col justify-between">
+                  <span class="font-serif italic text-base text-obsidian">Thank You</span>
+                  <span class="text-[8px] tracking-[0.2em] uppercase text-taupe">For Supporting Our Craft</span>
+                </div>
+                <!-- Obsidian Foil Business Card -->
+                <div class="absolute inset-0 bg-obsidian rounded-2xl border border-champagne/50 shadow-xl rotate-3 translate-x-4 translate-y-2 p-4 flex flex-col justify-between">
+                  <div class="flex justify-between items-center">
+                    <span class="font-serif text-xs tracking-[0.2em] uppercase text-champagne">Elenoire</span>
+                    <span class="w-2 h-2 rounded-full bg-champagne"></span>
+                  </div>
+                  <span class="text-[8px] text-ivory/75 tracking-[0.18em] uppercase">Gold Foil Business Card</span>
+                </div>
+              </div>
+              <span class="absolute top-4 right-5 text-xs uppercase tracking-[0.22em] text-obsidian/55 font-serif">03</span>
+            </div>
+            <div class="p-7 sm:p-8">
+              <h3 data-i18n="srv.cards.title" class="font-serif text-2xl sm:text-3xl text-obsidian">Business &amp; Thank You Cards</h3>
+              <p data-i18n="srv.cards.desc" class="text-sm text-taupe leading-relaxed mt-3 font-light">
+                Tactile, print-ready executive business cards and branded thank-you packaging cards featuring gold foil, embossing, and minimalist layout precision.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 sm:px-8 pb-7 sm:pb-8 pt-2 flex items-center justify-between border-t hairline">
+            <span data-i18n="srv.cards.meta" class="text-[11px] uppercase tracking-[0.16em] text-taupe">Business Cards • Thank-You Notes</span>
+            <button type="button" onclick="selectServiceAndScroll('Business & Thank You Cards')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.15em] font-medium hover:bg-champagne hover:text-obsidian transition-colors">
+              <span data-i18n="services.orderThis">Order This</span> →
+            </button>
+          </div>
+        </div>
+
+        <!-- 4. Menu Design -->
+        <div class="rounded-3xl bg-ivory border hairline overflow-hidden flex flex-col justify-between studio-card reveal reveal-delay-1">
+          <div>
+            <div class="h-56 bg-[#23201D] relative flex items-center justify-center p-8 overflow-hidden">
+              <div class="w-40 h-44 rounded-xl bg-ivory p-4 flex flex-col justify-between shadow-2xl border border-champagne/40">
+                <div class="text-center border-b hairline pb-2">
+                  <span class="text-[7px] uppercase tracking-[0.24em] text-champagneDark">Fine Dining &amp; Wine</span>
+                  <p class="font-serif text-base tracking-[0.14em] uppercase text-obsidian mt-0.5">Menu</p>
+                </div>
+                <div class="space-y-1.5 text-[8px] text-taupe my-auto py-1">
+                  <div class="flex justify-between"><span>Burrata &amp; Fig</span><span class="text-obsidian font-medium">$16</span></div>
+                  <div class="flex justify-between"><span>Filet Mignon</span><span class="text-obsidian font-medium">$44</span></div>
+                  <div class="flex justify-between"><span>Crème Brûlée</span><span class="text-obsidian font-medium">$14</span></div>
+                </div>
+                <div class="text-center pt-1 border-t hairline text-[7px] uppercase tracking-[0.2em] text-champagneDark">
+                  Chef’s Tasting Selection
+                </div>
+              </div>
+              <span class="absolute top-4 right-5 text-xs uppercase tracking-[0.22em] text-champagne/80 font-serif">04</span>
+            </div>
+            <div class="p-7 sm:p-8">
+              <h3 data-i18n="srv.menus.title" class="font-serif text-2xl sm:text-3xl text-obsidian">Menu Design</h3>
+              <p data-i18n="srv.menus.desc" class="text-sm text-taupe leading-relaxed mt-3 font-light">
+                Editorial menus for fine-dining restaurants, boutique cafés, cocktail lounges, and private banquet events—designed for effortless readability and luxury appeal.
+              </p>
+            </div>
+          </div>
+          <div class="px-7 sm:px-8 pb-7 sm:pb-8 pt-2 flex items-center justify-between border-t hairline">
+            <span data-i18n="srv.menus.meta" class="text-[11px] uppercase tracking-[0.16em] text-taupe">Restaurants • Cafés • Events</span>
+            <button type="button" onclick="selectServiceAndScroll('Menu Design')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.15em] font-medium hover:bg-champagne hover:text-obsidian transition-colors">
+              <span data-i18n="services.orderThis">Order This</span> →
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. PORTFOLIO GALLERY SECTION ==================== -->
+  <section id="portfolio" class="py-20 lg:py-28 bg-beige/45 border-y hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <!-- Header & Category Filters -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+        <div>
+          <p data-i18n="portfolio.eyebrow" class="text-xs uppercase tracking-[0.24em] text-champagneDark font-medium">Selected Works</p>
+          <h2 data-i18n="portfolio.title" class="font-serif text-3xl sm:text-4xl lg:text-5xl text-obsidian mt-2">
+            Portfolio Archive
+          </h2>
+        </div>
+
+        <!-- Filter Pills: All, Logos, Invitations, Cards, Menus -->
+        <div class="flex flex-wrap gap-2" id="portfolio-filters">
+          <button type="button" data-filter="all" data-i18n="filter.all" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] font-medium bg-obsidian text-ivory transition-all">
+            All
+          </button>
+          <button type="button" data-filter="logos" data-i18n="filter.logos" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] font-medium bg-ivory border hairline text-obsidian/75 hover:border-obsidian transition-all">
+            Logos
+          </button>
+          <button type="button" data-filter="invitations" data-i18n="filter.invitations" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] font-medium bg-ivory border hairline text-obsidian/75 hover:border-obsidian transition-all">
+            Invitations
+          </button>
+          <button type="button" data-filter="cards" data-i18n="filter.cards" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] font-medium bg-ivory border hairline text-obsidian/75 hover:border-obsidian transition-all">
+            Cards
+          </button>
+          <button type="button" data-filter="menus" data-i18n="filter.menus" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] font-medium bg-ivory border hairline text-obsidian/75 hover:border-obsidian transition-all">
+            Menus
+          </button>
+        </div>
+      </div>
+
+      <!-- Portfolio Grid (Rendered via JS for rich interactivity + Lightbox) -->
+      <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Populated dynamically by script -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. PRICING SECTION (WITH LIVE EDITABLE PRICES) ==================== -->
+  <section id="pricing" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <!-- Special Launch Discount Banner -->
+      <div class="mb-10 rounded-2xl bg-obsidian text-ivory border border-champagne/40 px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-luxury reveal">
+        <div class="flex items-center gap-3 text-center sm:text-left">
+          <span class="px-3 py-1 rounded-full foil-gradient text-obsidian text-[10px] uppercase tracking-[0.2em] font-semibold shrink-0">
+            <span data-i18n="pricing.promoTag">Limited Offer</span>
+          </span>
+          <p data-i18n="pricing.promoText" class="text-xs sm:text-sm tracking-wide text-ivory/95">
+            Special Launch Offer — Up to 28% Off All Design Packages
+          </p>
+        </div>
+        <a href="#order" data-i18n="pricing.promoCta" class="text-xs uppercase tracking-[0.16em] text-champagne hover:text-ivory transition-colors font-medium shrink-0">
+          Claim Offer →
+        </a>
+      </div>
+
+      <!-- Header & Studio Owner Price Editor Controls -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+        <div class="max-w-xl">
+          <p data-i18n="pricing.eyebrow" class="text-xs uppercase tracking-[0.24em] text-champagneDark font-medium">Investment</p>
+          <h2 data-i18n="pricing.title" class="font-serif text-3xl sm:text-4xl lg:text-5xl text-obsidian mt-2">
+            Transparent Design Packages
+          </h2>
+          <p data-i18n="pricing.subtitle" class="text-sm sm:text-base text-taupe mt-3 font-light">
+            Tailored packages crafted around logos, invitations, cards, and menus. Need a custom combination? Let’s create a bespoke proposal.
+          </p>
+        </div>
+
+        <!-- Editable Prices Toolbar -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <button type="button" id="toggle-edit-prices" onclick="togglePriceEditMode()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border hairline bg-beige/60 text-xs uppercase tracking-[0.14em] font-medium text-obsidian hover:border-champagne transition-all">
+            <svg class="w-3.5 h-3.5 text-champagneDark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+            </svg>
+            <span id="edit-prices-label" data-i18n="pricing.editBtn">Edit Prices</span>
+          </button>
+          <button type="button" id="reset-prices-btn" onclick="resetDefaultPrices()" class="hidden px-3.5 py-2.5 rounded-full border hairline text-xs uppercase tracking-[0.12em] text-taupe hover:text-obsidian transition-colors">
+            <span data-i18n="pricing.resetBtn">Reset</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Helper Notice when Price Edit Mode is Active -->
+      <div id="edit-mode-banner" class="hidden mb-8 p-4 rounded-2xl bg-beige/80 border border-champagne/50 flex items-center justify-between text-xs text-obsidian">
+        <span data-i18n="pricing.editNotice">Price Edit Mode is active — click any original or discounted price below to customize it. Changes save automatically in your browser.</span>
+        <button type="button" onclick="togglePriceEditMode()" class="underline font-medium ml-4">Done</button>
+      </div>
+
+      <!-- 3 Pricing Tiers Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        
+        <!-- Tier 1: Basic Package -->
+        <div class="rounded-3xl bg-ivory border hairline p-8 sm:p-10 flex flex-col justify-between studio-card reveal">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span data-i18n="pkg.basic.tag" class="text-xs uppercase tracking-[0.2em] text-taupe">Essential</span>
+              <span data-i18n="pkg.basic.discount" class="px-3 py-1 rounded-full bg-champagne/20 text-champagneDark text-[10px] uppercase tracking-[0.16em] font-semibold">
+                Save 28% • -7,000 ֏
+              </span>
+            </div>
+            <h3 data-i18n="pkg.basic.name" class="font-serif text-3xl text-obsidian mt-2">Basic Package</h3>
+            <p data-i18n="pkg.basic.desc" class="text-xs sm:text-sm text-taupe mt-2 font-light">
+              Ideal for a single signature design: bespoke Logo, Business/Thank-You Card, or Event Invitation.
+            </p>
+
+            <!-- Editable Original & Discounted Price -->
+            <div class="my-7 pb-7 border-b hairline">
+              <div class="flex items-center gap-2 mb-1">
+                <span id="orig-basic" data-pkg="orig-basic" contenteditable="false" class="price-value text-sm text-taupe line-through">25,000 ֏</span>
+              </div>
+              <div class="flex items-baseline gap-2">
+                <span id="price-basic" data-pkg="basic" contenteditable="false" class="price-value font-serif text-4xl sm:text-5xl text-obsidian font-medium">18,000 ֏</span>
+                <span data-i18n="pricing.starting" class="text-xs text-taupe uppercase tracking-wider">/ project</span>
+              </div>
+            </div>
+
+            <!-- Features -->
+            <ul class="space-y-3.5 text-sm text-obsidian/85 font-light">
+              <li class="flex items-start gap-3">
+                <span class="text-champagneDark mt-0.5">✦</span>
+                <span data-i18n="pkg.basic.f1">2 Custom Logo Concepts OR Bespoke Card / Invitation</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-champagneDark mt-0.5">✦</span>
+                <span data-i18n="pkg.basic.f2">Curated Color Palette &amp; Typography Pairing</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-champagneDark mt-0.5">✦</span>
+                <span data-i18n="pkg.basic.f3">High-Res Vector SVG, PNG &amp; Print-Ready PDF</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-champagneDark mt-0.5">✦</span>
+                <span data-i18n="pkg.basic.f4">2 Rounds of Refinements</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-8 mt-8 border-t hairline">
+            <button type="button" onclick="choosePackage('Basic Package', 'price-basic')" class="w-full py-4 rounded-full border border-obsidian text-obsidian text-xs uppercase tracking-[0.16em] font-medium hover:bg-obsidian hover:text-ivory transition-all duration-300">
+              <span data-i18n="pricing.chooseBtn">Select Basic</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Tier 2: Standard Package (Featured Signature Tier) -->
+        <div class="rounded-3xl bg-obsidian text-ivory border-2 border-champagne p-8 sm:p-10 flex flex-col justify-between shadow-gold relative studio-card reveal reveal-delay-1">
+          <!-- Most Popular Badge -->
+          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full foil-gradient text-obsidian text-[10px] uppercase tracking-[0.22em] font-semibold shadow-sm whitespace-nowrap">
+            <span data-i18n="pkg.standard.badge">Most Popular</span>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span data-i18n="pkg.standard.tag" class="text-xs uppercase tracking-[0.2em] text-champagne">Signature</span>
+              <span data-i18n="pkg.standard.discount" class="px-3 py-1 rounded-full bg-champagne/20 text-champagne text-[10px] uppercase tracking-[0.16em] font-semibold">
+                Save 22% • -10,000 ֏
+              </span>
+            </div>
+            <h3 data-i18n="pkg.standard.name" class="font-serif text-3xl text-ivory mt-2">Standard Package</h3>
+            <p data-i18n="pkg.standard.desc" class="text-xs sm:text-sm text-ivory/70 mt-2 font-light">
+              Complete Logo + Cards suite OR Full Wedding/Event Invitation + Menu design package.
+            </p>
+
+            <!-- Editable Original & Discounted Price -->
+            <div class="my-7 pb-7 border-b hairline-light">
+              <div class="flex items-center gap-2 mb-1">
+                <span id="orig-standard" data-pkg="orig-standard" contenteditable="false" class="price-value text-sm text-ivory/50 line-through">45,000 ֏</span>
+              </div>
+              <div class="flex items-baseline gap-2">
+                <span id="price-standard" data-pkg="standard" contenteditable="false" class="price-value font-serif text-4xl sm:text-5xl text-champagne font-medium">35,000 ֏</span>
+                <span data-i18n="pricing.starting" class="text-xs text-ivory/60 uppercase tracking-wider">/ project</span>
+              </div>
+            </div>
+
+            <!-- Features -->
+            <ul class="space-y-3.5 text-sm text-ivory/90 font-light">
+              <li class="flex items-start gap-3">
+                <span class="text-champagne mt-0.5">✦</span>
+                <span data-i18n="pkg.standard.f1">Primary Logo, Secondary Mark &amp; Foil-Ready Monogram</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-champagne mt-0.5">✦</span>
+                <span data-i18n="pkg.standard.f2">Luxury Business Card &amp; Matching Thank-You Card</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-champagne mt-0.5">✦</span>
+                <span data-i18n="pkg.standard.f3">Custom Restaurant/Event Menu OR Full Invitation Suite</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-champagne mt-0.5">✦</span>
+                <span data-i18n="pkg.standard.f4">Print Press Specifications (Foil, Emboss &amp; Paper Guide)</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-champagne mt-0.5">✦</span>
+                <span data-i18n="pkg.standard.f5">4 Rounds of Refinements + Priority Delivery</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-8 mt-8 border-t hairline-light">
+            <button type="button" onclick="choosePackage('Standard Package', 'price-standard')" class="w-full py-4 rounded-full foil-gradient text-obsidian text-xs uppercase tracking-[0.16em] font-semibold hover:opacity-95 transition-all duration-300 shadow-lg">
+              <span data-i18n="pricing.chooseStdBtn">Select Standard</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Tier 3: Premium Package -->
+        <div class="rounded-3xl bg-beige/65 border hairline p-8 sm:p-10 flex flex-col justify-between studio-card reveal reveal-delay-2">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span data-i18n="pkg.premium.tag" class="text-xs uppercase tracking-[0.2em] text-champagneDark">Haute Atelier</span>
+              <span data-i18n="pkg.premium.discount" class="px-3 py-1 rounded-full bg-champagne/25 text-champagneDark text-[10px] uppercase tracking-[0.16em] font-semibold">
+                Save 25% • -20,000 ֏
+              </span>
+            </div>
+            <h3 data-i18n="pkg.premium.name" class="font-serif text-3xl text-obsidian mt-2">Premium Package</h3>
+            <p data-i18n="pkg.premium.desc" class="text-xs sm:text-sm text-taupe mt-2 font-light">
+              Full luxury suite: Custom Logo + Invitations + Business/Thank-You Cards + Menu Design.
+            </p>
+
+            <!-- Editable Original & Discounted Price -->
+            <div class="my-7 pb-7 border-b hairline">
+              <div class="flex items-center gap-2 mb-1">
+                <span id="orig-premium" data-pkg="orig-premium" contenteditable="false" class="price-value text-sm text-taupe line-through">80,000 ֏</span>
+              </div>
+              <div class="flex items-baseline gap-2">
+                <span id="price-premium" data-pkg="premium" contenteditable="false" class="price-value font-serif text-4xl sm:text-5xl text-obsidian font-medium">60,000 ֏</span>
+                <span data-i18n="pricing.starting" class="text-xs text-taupe uppercase tracking-wider">/ project</span>
+              </div>
+            </div>
+
+            <!-- Features -->
+            <ul class="space-y-3.5 text-sm text-obsidian/85 font-light">
+              <li class="flex items-start gap-3">
+                <span class="text-champagneDark mt-0.5">✦</span>
+                <span data-i18n="pkg.premium.f1">Complete Logo System &amp; Custom Wax-Seal Emblem</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-champagneDark mt-0.5">✦</span>
+                <span data-i18n="pkg.premium.f2">Full Wedding/VIP Invitation Suite (Invite, RSVP &amp; Envelope)</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-champagneDark mt-0.5">✦</span>
+                <span data-i18n="pkg.premium.f3">Executive Business Cards &amp; Custom Thank-You Stationery</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-champagneDark mt-0.5">✦</span>
+                <span data-i18n="pkg.premium.f4">Multi-Page Dining, Drinks &amp; Event Table Menu Suite</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-champagneDark mt-0.5">✦</span>
+                <span data-i18n="pkg.premium.f5">Unlimited Revisions &amp; 1-on-1 Creative Consultation</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-8 mt-8 border-t hairline">
+            <button type="button" onclick="choosePackage('Premium Package', 'price-premium')" class="w-full py-4 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.16em] font-medium hover:bg-champagne hover:text-obsidian transition-all duration-300">
+              <span data-i18n="pricing.choosePremBtn">Select Premium</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. ORDER SECTION ==================== -->
+  <section id="order" class="py-20 lg:py-28 bg-obsidian text-ivory relative overflow-hidden">
+    <!-- Subtle Champagne Glow -->
+    <div class="pointer-events-none absolute top-0 right-1/4 w-[480px] h-[480px] rounded-full bg-champagne/10 blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        
+        <!-- Left Conversion Copy & Process -->
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <p data-i18n="order.eyebrow" class="text-xs uppercase tracking-[0.24em] text-champagne font-medium">Start Your Project</p>
+          <h2 data-i18n="order.title" class="font-serif text-3xl sm:text-4xl lg:text-5xl text-ivory leading-tight">
+            Bring Your Vision To Life.
+          </h2>
+          <p data-i18n="order.subtitle" class="text-sm sm:text-base text-ivory/70 leading-relaxed font-light">
+            Tell us about your brand, aesthetic goals, and timeline. Within 24 hours, our creative director will review your brief and send a tailored proposal.
+          </p>
+
+          <!-- 3-Step Process -->
+          <div class="space-y-5 pt-4 border-t hairline-light">
+            <div class="flex gap-4">
+              <span class="w-8 h-8 rounded-full border border-champagne/50 text-champagne font-serif flex items-center justify-center shrink-0">1</span>
+              <div>
+                <h3 data-i18n="order.step1Title" class="font-serif text-lg text-ivory">Share Your Brief</h3>
+                <p data-i18n="order.step1Desc" class="text-xs text-ivory/65 mt-0.5 font-light">Select your desired design service, budget, and describe your aesthetic vision.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <span class="w-8 h-8 rounded-full border border-champagne/50 text-champagne font-serif flex items-center justify-center shrink-0">2</span>
+              <div>
+                <h3 data-i18n="order.step2Title" class="font-serif text-lg text-ivory">Creative Direction & Concepts</h3>
+                <p data-i18n="order.step2Desc" class="text-xs text-ivory/65 mt-0.5 font-light">We craft bespoke concepts curated specifically around your brand positioning.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <span class="w-8 h-8 rounded-full border border-champagne/50 text-champagne font-serif flex items-center justify-center shrink-0">3</span>
+              <div>
+                <h3 data-i18n="order.step3Title" class="font-serif text-lg text-ivory">Refinement & Final Delivery</h3>
+                <p data-i18n="order.step3Desc" class="text-xs text-ivory/65 mt-0.5 font-light">Receive polished, print-ready and digital-ready files prepared to launch.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right High-Converting Order Form Card -->
+        <div class="lg:col-span-7 reveal reveal-delay-1">
+          <div class="rounded-3xl bg-ivory text-obsidian p-6 sm:p-10 shadow-2xl border border-champagne/30">
+            
+            <!-- Order Form -->
+            <form id="order-form" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- Full Name -->
+                <div>
+                  <label for="order-name" data-i18n="form.nameLabel" class="block text-xs uppercase tracking-[0.14em] text-obsidian/80 font-medium mb-2">
+                    Full Name *
+                  </label>
+                  <input
+                    type="text"
+                    id="order-name"
+                    name="name"
+                    required
+                    placeholder="e.g., Ani Sargsyan"
+                    class="w-full px-4 py-3.5 rounded-xl bg-beige/40 border hairline text-sm text-obsidian placeholder:text-taupe/70 focus:outline-none focus:border-champagne transition-colors"
+                  />
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                  <label for="order-contact" data-i18n="form.contactLabel" class="block text-xs uppercase tracking-[0.14em] text-obsidian/80 font-medium mb-2">
+                    Contact Info (WhatsApp / Email / Phone) *
+                  </label>
+                  <input
+                    type="text"
+                    id="order-contact"
+                    name="contact"
+                    required
+                    placeholder="+374 99 000 000 or name@email.com"
+                    class="w-full px-4 py-3.5 rounded-xl bg-beige/40 border hairline text-sm text-obsidian placeholder:text-taupe/70 focus:outline-none focus:border-champagne transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- Type of Design -->
+                <div>
+                  <label for="order-service" data-i18n="form.serviceLabel" class="block text-xs uppercase tracking-[0.14em] text-obsidian/80 font-medium mb-2">
+                    Type of Design *
+                  </label>
+                  <select
+                    id="order-service"
+                    name="service"
+                    required
+                    class="w-full px-4 py-3.5 rounded-xl bg-beige/40 border hairline text-sm text-obsidian focus:outline-none focus:border-champagne transition-colors"
+                  >
+                    <option value="Logo Design" data-i18n="opt.logo">Logo Design</option>
+                    <option value="Invitations" data-i18n="opt.invitations">Invitations (Wedding, Event, VIP)</option>
+                    <option value="Business & Thank You Cards" data-i18n="opt.cards">Business &amp; Thank You Cards</option>
+                    <option value="Menu Design" data-i18n="opt.menus">Menu Design (Restaurants, Cafés, Events)</option>
+                    <option value="Custom Package" data-i18n="opt.custom">Custom Package</option>
+                    <option value="Basic Package" data-i18n="opt.basic">Basic Package</option>
+                    <option value="Standard Package" data-i18n="opt.standard">Standard Package</option>
+                    <option value="Premium Package" data-i18n="opt.premium">Premium Package</option>
+                  </select>
+                </div>
+
+                <!-- Budget -->
+                <div>
+                  <label for="order-budget" data-i18n="form.budgetLabel" class="block text-xs uppercase tracking-[0.14em] text-obsidian/80 font-medium mb-2">
+                    Estimated Budget (AMD)
+                  </label>
+                  <select
+                    id="order-budget"
+                    name="budget"
+                    class="w-full px-4 py-3.5 rounded-xl bg-beige/40 border hairline text-sm text-obsidian focus:outline-none focus:border-champagne transition-colors"
+                  >
+                    <option value="15,000 – 25,000 ֏">15,000 – 25,000 ֏</option>
+                    <option value="25,000 – 45,000 ֏">25,000 – 45,000 ֏</option>
+                    <option value="45,000 – 70,000 ֏">45,000 – 70,000 ֏</option>
+                    <option value="70,000+ ֏">70,000+ ֏</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Description of Idea -->
+              <div>
+                <label for="order-idea" data-i18n="form.ideaLabel" class="block text-xs uppercase tracking-[0.14em] text-obsidian/80 font-medium mb-2">
+                  Description of Your Idea *
+                </label>
+                <textarea
+                  id="order-idea"
+                  name="idea"
+                  rows="4"
+                  required
+                  placeholder="Tell us about your brand name, style preferences, colors, or inspiration..."
+                  class="w-full px-4 py-3.5 rounded-xl bg-beige/40 border hairline text-sm text-obsidian placeholder:text-taupe/70 focus:outline-none focus:border-champagne transition-colors resize-none"
+                ></textarea>
+              </div>
+
+              <!-- Validation Message -->
+              <p id="form-error" class="hidden text-xs text-red-700 bg-red-50 border border-red-200 rounded-xl px-4 py-2.5">
+                Please fill in your name, contact information, and a brief description of your idea.
+              </p>
+
+              <!-- Submit CTA -->
+              <button
+                type="submit"
+                class="w-full py-4 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.18em] font-medium hover:bg-champagne hover:text-obsidian transition-all duration-300 shadow-luxury"
+              >
+                <span data-i18n="form.submitBtn">Submit Design Order</span>
+              </button>
+            </form>
+
+            <!-- Confirmation Success State (Hidden until submitted) -->
+            <div id="order-success" class="hidden text-center py-6 space-y-5">
+              <div class="w-14 h-14 mx-auto rounded-full foil-gradient text-obsidian flex items-center justify-center shadow-md">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <h3 data-i18n="form.successTitle" class="font-serif text-3xl text-obsidian">Thank You For Your Order</h3>
+              <p data-i18n="form.successDesc" class="text-sm text-taupe max-w-md mx-auto leading-relaxed">
+                We have received your design brief. Our team will reach out shortly, or you can send this summary directly via WhatsApp for instant priority response.
+              </p>
+              
+              <!-- Summary Box -->
+              <div id="order-summary-box" class="text-left bg-beige/50 border hairline rounded-2xl p-5 text-xs space-y-1.5 text-obsidian/85 max-w-md mx-auto"></div>
+
+              <div class="flex flex-wrap justify-center gap-3 pt-2">
+                <a id="send-whatsapp-order" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.15em] font-medium hover:bg-champagne hover:text-obsidian transition-all">
+                  <span data-i18n="form.sendWhatsApp">Send via WhatsApp</span> ↗
+                </a>
+                <button type="button" onclick="resetOrderForm()" class="px-6 py-3.5 rounded-full border hairline text-xs uppercase tracking-[0.15em] text-obsidian hover:bg-beige/60 transition-colors">
+                  <span data-i18n="form.newOrder">New Request</span>
+      <!-- Direct Social & Contact Buttons (Instagram, WhatsApp, Phone, Email) -->
+      <div class="mt-10 flex flex-wrap items-center justify-center gap-4">
+        <!-- Instagram Button -->
+        <a
+          href="https://instagram.com/elenoire_studio.am"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.14em] font-medium hover:bg-champagne hover:text-obsidian transition-all duration-300 shadow-sm"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <rect x="2" y="2" width="20" height="20" rx="5" stroke-width="1.6" />
+            <circle cx="12" cy="12" r="4" stroke-width="1.6" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+          </svg>
+          <span class="lowercase tracking-wider text-sm font-normal">@elenoire_studio.am</span>
+        </a>
+
+        <!-- WhatsApp Button -->
+        <a
+          href="https://wa.me/37498644541?text=Hello%20Elenoire%20Studio!%20I%20would%20love%20to%20inquire%20about%20a%20design%20project."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full bg-beige border border-obsidian/15 text-obsidian text-xs uppercase tracking-[0.14em] font-medium hover:border-obsidian hover:bg-champagne/25 transition-all duration-300"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+          </svg>
+          <span>WhatsApp: +374 98 64 45 41</span>
+        </a>
+
+        <!-- Direct Phone Call Button -->
+        <a
+          href="tel:+37498644541"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full border border-obsidian/25 bg-ivory text-obsidian text-xs uppercase tracking-[0.14em] font-medium hover:border-obsidian hover:bg-beige/50 transition-all duration-300"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+          <span>+374 98 64 45 41</span>
+        </a>
+
+        <!-- Email Button (Opens Mailto + Copies Email) -->
+        <a
+          href="mailto:elenoirestudio@gmail.com"
+          onclick="copyStudioEmail()"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full border border-obsidian/25 bg-ivory text-obsidian text-xs tracking-[0.06em] font-medium hover:border-obsidian hover:bg-beige/50 transition-all duration-300"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+          <span id="email-btn-text">elenoirestudio@gmail.com</span>
+        </a>
+      </div>
+
+      <!-- Toast Feedback for Email Copy -->
+      <p id="copy-toast" class="hidden mt-4 text-xs text-champagneDark font-medium tracking-wide">
+        Email address copied to clipboard!
+      </p>
+    </div>
+  </section>
+
+  <!-- Minimal Luxury Footer -->
+  <footer class="bg-obsidian text-ivory/75 border-t hairline-light py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 space-y-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <span class="font-serif text-xl tracking-[0.16em] uppercase text-ivory">Elenoire Studio</span>
+          <span class="text-champagne">•</span>
+          <span data-i18n="hero.tagline" class="text-xs tracking-[0.14em] text-ivory/60">Your Vision, Our Design.</span>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-6 text-xs uppercase tracking-[0.14em]">
+          <a href="#home" data-i18n="nav.home" class="hover:text-champagne transition-colors">Home</a>
+          <a href="#services" data-i18n="nav.services" class="hover:text-champagne transition-colors">Services</a>
+          <a href="#portfolio" data-i18n="nav.portfolio" class="hover:text-champagne transition-colors">Portfolio</a>
+          <a href="#pricing" data-i18n="nav.pricing" class="hover:text-champagne transition-colors">Pricing</a>
+          <a href="#order" data-i18n="nav.orderBtn" class="hover:text-champagne transition-colors">Order Now</a>
+        </div>
+      </div>
+
+      <div class="pt-6 border-t hairline-light flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/60">
+        <div class="flex flex-wrap items-center justify-center gap-5">
+          <a href="https://instagram.com/elenoire_studio.am" target="_blank" rel="noopener noreferrer" class="hover:text-champagne transition-colors">@elenoire_studio.am</a>
+          <span>•</span>
+          <a href="tel:+37498644541" class="hover:text-champagne transition-colors">+374 98 64 45 41</a>
+          <span>•</span>
+          <a href="mailto:elenoirestudio@gmail.com" class="hover:text-champagne transition-colors">elenoirestudio@gmail.com</a>
+        </div>
+        <p class="text-ivory/50">
+          © <span id="year"></span> Elenoire Studio. <span data-i18n="footer.rights">All rights reserved.</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PORTFOLIO LIGHTBOX MODAL ==================== -->
+  <div id="portfolio-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/80 backdrop-blur-sm p-4 sm:p-6" role="dialog" aria-modal="true">
+    <div class="bg-ivory rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-champagne/40 relative animate-[fadeIn_0.3s_ease]">
+      <button type="button" onclick="closePortfolioModal()" aria-label="Close modal" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-ivory/90 border hairline flex items-center justify-center text-obsidian hover:bg-obsidian hover:text-ivory transition-colors">
+        ✕
+      </button>
+
+      <!-- Visual Preview Banner -->
+      <div id="modal-visual" class="h-64 sm:h-72 flex items-center justify-center p-8 relative"></div>
+
+      <!-- Details Body -->
+      <div class="p-6 sm:p-8 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span id="modal-category" class="text-xs uppercase tracking-[0.2em] text-champagneDark font-medium"></span>
+            <h3 id="modal-title" class="font-serif text-3xl text-obsidian mt-1"></h3>
+          </div>
+          <!-- Color Swatches -->
+          <div id="modal-swatches" class="flex items-center gap-2"></div>
+        </div>
+
+        <p id="modal-desc" class="text-sm text-taupe leading-relaxed font-light"></p>
+
+        <div class="pt-4 border-t hairline flex flex-wrap items-center justify-between gap-4">
+          <div id="modal-deliverables" class="text-xs text-obsidian/80"></div>
+          <button type="button" id="modal-order-btn" class="px-6 py-3 rounded-full bg-obsidian text-ivory text-xs uppercase tracking-[0.15em] font-medium hover:bg-champagne hover:text-obsidian transition-colors">
+            <span data-i18n="modal.requestSimilar">Request Similar Design</span> →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT: BILINGUAL ENGINE, PORTFOLIO, EDITABLE PRICING & ORDER FLOW ==================== -->
+  <script>
+    // Set current copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // 1. BILINGUAL DICTIONARY (ENGLISH & ARMENIAN)
+    const translations = {
+      en: {
+        'nav.home': 'Home',
+        'nav.about': 'About',
+        'nav.services': 'Services',
+        'nav.portfolio': 'Portfolio',
+        'nav.pricing': 'Pricing',
+        'nav.contact': 'Contact',
+        'nav.orderBtn': 'Order Now',
+
+        'hero.tagline': 'Your Vision, Our Design.',
+        'hero.headlineStart': 'Design That Makes',
+        'hero.headlineAccent': 'You Stand Out.',
+        'hero.intro': 'Elenoire Studio is a boutique creative design atelier specializing in bespoke logos, wedding & VIP invitations, luxury business & thank-you cards, and editorial menus crafted with timeless elegance.',
+        'hero.ctaOrder': 'Order Now',
+        'hero.ctaContact': 'Contact Us',
+        'hero.stat1': 'Designs Crafted',
+        'hero.stat2': 'Bespoke Artistry',
+        'hero.stat3': 'Client Satisfaction',
+        'hero.mockupLabel': 'Signature Print & Logo Suite',
+        'hero.mockupSub': 'Logos • Invitations • Cards • Menus',
+        'hero.viewWork': 'Explore',
+        'hero.featuredEyebrow': 'Curated Highlights',
+        'hero.featuredTitle': 'Selected Visual Signatures',
+        'hero.featuredLink': 'View Full Gallery →',
+
+        'about.eyebrow': 'About The Studio',
+        'about.title': 'Where Strategic Clarity Meets Timeless Elegance.',
+        'about.quote': '“True luxury whispers. It lives in balanced proportions, refined typography, and unforgettable first impressions.”',
+        'about.role': 'Logos • Invitations • Cards • Menus',
+        'about.p1': 'Elenoire Studio is a boutique creative design house focused exclusively on four signature crafts: bespoke logos, luxury invitations, business & thank-you cards, and editorial menus. We collaborate with discerning brands, restaurants, and event hosts to shape unforgettable tactile and visual impressions.',
+        'about.p2': 'Every monogram, wedding suite, foil-pressed card, and restaurant menu is designed from scratch—balancing refined typography, noble materials, and editorial restraint so every piece feels truly iconic.',
+        'about.pillar1Title': 'Bespoke Craft',
+        'about.pillar1Desc': 'Zero generic templates—every concept is tailored exclusively to your brand or event.',
+        'about.pillar2Title': 'Refined Aesthetic',
+        'about.pillar2Desc': 'Harmonious palettes, curated typography, and editorial balance that endure trends.',
+        'about.pillar3Title': 'Print & Digital Ready',
+        'about.pillar3Desc': 'Delivered in high-resolution vector, foil-ready press files, and digital formats.',
+
+        'services.eyebrow': 'Our Expertise',
+        'services.title': 'Specialized Design Services',
+        'services.subtitle': 'Dedicated mastery across our four signature disciplines—crafted to elevate brands, celebrations, and hospitality experiences.',
+        'services.orderThis': 'Order This',
+
+        'srv.logo.title': 'Logo Design',
+        'srv.logo.desc': 'Distinctive wordmarks, custom monograms, and timeless brand emblems engineered for instant recognition across print, packaging, and digital platforms.',
+        'srv.logo.meta': 'Vector • Monogram • Brand Mark',
+        'srv.invites.title': 'Invitations',
+        'srv.invites.desc': 'Bespoke wedding suites, luxury event & VIP invitations, RSVP cards, wax-seal monograms, and matching digital invitations crafted for unforgettable celebrations.',
+        'srv.invites.meta': 'Wedding • Event • VIP • Digital',
+        'srv.cards.title': 'Business & Thank You Cards',
+        'srv.cards.desc': 'Tactile, print-ready executive business cards and branded thank-you packaging cards featuring gold foil, embossing, and minimalist layout precision.',
+        'srv.cards.meta': 'Business Cards • Thank-You Notes',
+        'srv.menus.title': 'Menu Design',
+        'srv.menus.desc': 'Editorial menus for fine-dining restaurants, boutique cafés, cocktail lounges, and private banquet events—designed for effortless readability and luxury appeal.',
+        'srv.menus.meta': 'Restaurants • Cafés • Events',
+
+        'portfolio.eyebrow': 'Selected Works',
+        'portfolio.title': 'Portfolio Archive',
+        'filter.all': 'All',
+        'filter.logos': 'Logos',
+        'filter.invitations': 'Invitations',
+        'filter.cards': 'Cards',
+        'filter.menus': 'Menus',
+
+        'pricing.eyebrow': 'Investment',
+        'pricing.title': 'Transparent Design Packages',
+        'pricing.subtitle': 'Tailored packages crafted around logos, invitations, cards, and menus. Need a custom combination? Let’s create a bespoke proposal.',
+        'pricing.promoTag': 'Limited Offer',
+        'pricing.promoText': 'Special Launch Offer — Up to 28% Off All Design Packages',
+        'pricing.promoCta': 'Claim Offer →',
+        'pricing.editBtn': 'Edit Prices',
+        'pricing.resetBtn': 'Reset',
+        'pricing.editNotice': 'Price Edit Mode is active — click any original or discounted price below to customize it. Changes save automatically in your browser.',
+        'pricing.starting': '/ project',
+        'pricing.chooseBtn': 'Select Basic',
+        'pricing.chooseStdBtn': 'Select Standard',
+        'pricing.choosePremBtn': 'Select Premium',
+
+        'pkg.basic.tag': 'Essential',
+        'pkg.basic.discount': 'Save 28% • -7,000 ֏',
+        'pkg.basic.name': 'Basic Package',
+        'pkg.basic.desc': 'Ideal for a single signature design: bespoke Logo, Business/Thank-You Card, or Event Invitation.',
+        'pkg.basic.f1': '2 Custom Logo Concepts OR Bespoke Card / Invitation',
+        'pkg.basic.f2': 'Curated Color Palette & Typography Pairing',
+        'pkg.basic.f3': 'High-Res Vector SVG, PNG & Print-Ready PDF',
+        'pkg.basic.f4': '2 Rounds of Refinements',
+
+        'pkg.standard.badge': 'Most Popular',
+        'pkg.standard.tag': 'Signature',
+        'pkg.standard.discount': 'Save 22% • -10,000 ֏',
+        'pkg.standard.name': 'Standard Package',
+        'pkg.standard.desc': 'Complete Logo + Cards suite OR Full Wedding/Event Invitation + Menu design package.',
+        'pkg.standard.f1': 'Primary Logo, Secondary Mark & Foil-Ready Monogram',
+        'pkg.standard.f2': 'Luxury Business Card & Matching Thank-You Card',
+        'pkg.standard.f3': 'Custom Restaurant/Event Menu OR Full Invitation Suite',
+        'pkg.standard.f4': 'Print Press Specifications (Foil, Emboss & Paper Guide)',
+        'pkg.standard.f5': '4 Rounds of Refinements + Priority Delivery',
+
+        'pkg.premium.tag': 'Haute Atelier',
+        'pkg.premium.discount': 'Save 25% • -20,000 ֏',
+        'pkg.premium.name': 'Premium Package',
+        'pkg.premium.desc': 'Full luxury suite: Custom Logo + Invitations + Business/Thank-You Cards + Menu Design.',
+        'pkg.premium.f1': 'Complete Logo System & Custom Wax-Seal Emblem',
+        'pkg.premium.f2': 'Full Wedding/VIP Invitation Suite (Invite, RSVP & Envelope)',
+        'pkg.premium.f3': 'Executive Business Cards & Custom Thank-You Stationery',
+        'pkg.premium.f4': 'Multi-Page Dining, Drinks & Event Table Menu Suite',
+        'pkg.premium.f5': 'Unlimited Revisions & 1-on-1 Creative Consultation',
+
+        'order.eyebrow': 'Start Your Project',
+        'order.title': 'Bring Your Vision To Life.',
+        'order.subtitle': 'Tell us about your logo, invitation, card, or menu project. Within 24 hours, we will review your brief and send a tailored proposal.',
+        'order.step1Title': 'Share Your Brief',
+        'order.step1Desc': 'Select your desired design service, budget, and describe your aesthetic vision.',
+        'order.step2Title': 'Creative Direction & Concepts',
+        'order.step2Desc': 'We craft bespoke concepts curated specifically around your brand or event.',
+        'order.step3Title': 'Refinement & Final Delivery',
+        'order.step3Desc': 'Receive polished, print-ready and digital-ready files prepared for production.',
+
+        'form.nameLabel': 'Full Name *',
+        'form.contactLabel': 'Contact Info (WhatsApp / Email / Phone) *',
+        'form.serviceLabel': 'Type of Design *',
+        'form.budgetLabel': 'Estimated Budget (AMD)',
+        'form.ideaLabel': 'Description of Your Idea *',
+        'form.submitBtn': 'Submit Design Order',
+        'form.successTitle': 'Thank You For Your Order',
+        'form.successDesc': 'We have received your design brief. Our team will reach out shortly, or you can send this summary directly via WhatsApp for instant priority response.',
+        'form.sendWhatsApp': 'Send via WhatsApp',
+        'form.newOrder': 'New Request',
+
+        'opt.logo': 'Logo Design',
+        'opt.invitations': 'Invitations (Wedding, Event, VIP)',
+        'opt.cards': 'Business & Thank You Cards',
+        'opt.menus': 'Menu Design (Restaurants, Cafés, Events)',
+        'opt.custom': 'Custom Package',
+        'opt.basic': 'Basic Package',
+        'opt.standard': 'Standard Package',
+        'opt.premium': 'Premium Package',
+
+        'contact.eyebrow': 'Direct Concierge',
+        'contact.title': 'Let’s Create Something Iconic',
+        'contact.subtitle': 'Prefer a direct conversation? Connect with Elenoire Studio on Instagram, WhatsApp, or Email for inquiries and custom collaborations.',
+        'modal.requestSimilar': 'Request Similar Design',
+        'footer.rights': 'All rights reserved.'
+      },
+      hy: {
+        'nav.home': 'Գլխավոր',
+        'nav.about': 'Մեր մասին',
+        'nav.services': 'Ծառայություններ',
+        'nav.portfolio': 'Պորտֆոլիո',
+        'nav.pricing': 'Գնացուցակ',
+        'nav.contact': 'Կապ',
+        'nav.orderBtn': 'Պատվիրել հիմա',
+
+        'hero.tagline': 'Ձեր տեսլականը, մեր դիզայնը',
+        'hero.headlineStart': 'Դիզայն, որը ձեզ դարձնում է',
+        'hero.headlineAccent': 'առանձնահատուկ',
+        'hero.intro': 'Elenoire Studio-ն պրեմիում դիզայն ստուդիա է, որը մասնագիտացած է անհատական լոգոների, հարսանեկան և VIP հրավիրատոմսերի, այցեքարտերի, շնորհակալական բացիկների և ռեստորանային մենյուների նրբաճաշակ դիզայնի մեջ։',
+        'hero.ctaOrder': 'Պատվիրել հիմա',
+        'hero.ctaContact': 'Կապ մեզ հետ',
+        'hero.stat1': 'Ստեղծված աշխատանքներ',
+        'hero.stat2': 'Անհատական ձեռագիր',
+        'hero.stat3': 'Գոհ հաճախորդներ',
+        'hero.mockupLabel': 'Լոգոների և տպագրության փաթեթ',
+        'hero.mockupSub': 'Լոգոներ • Հրավիրատոմսեր • Քարտեր • Մենյուներ',
+        'hero.viewWork': 'Դիտել',
+        'hero.featuredEyebrow': 'Ընտրված աշխատանքներ',
+        'hero.featuredTitle': 'Բրենդային և տպագրական լավագույն լուծումներ',
+        'hero.featuredLink': 'Դիտել ամբողջ պորտֆոլիոն →',
+
+        'about.eyebrow': 'Ստուդիայի մասին',
+        'about.title': 'Որտեղ ռազմավարական հստակությունը հանդիպում է նրբագեղությանը',
+        'about.quote': '«Իրական շքեղությունը չի աղմկում․ այն ապրում է հավասարակշռված համամասնությունների, նուրբ տիպոգրաֆիկայի և անմոռանալի առաջին տպավորության մեջ»։',
+        'about.role': 'Լոգոներ • Հրավիրատոմսեր • Քարտեր • Մենյուներ',
+        'about.p1': 'Elenoire Studio-ն ստեղծագործական դիզայն ստուդիա է, որը կենտրոնացած է չորս հիմնական ուղղությունների վրա՝ լոգոների դիզայն, հրավիրատոմսեր, այցեքարտեր և շնորհակալական բացիկներ, ինչպես նաև մենյուների դիզայն։ Մենք համագործակցում ենք բրենդների, ռեստորանների և միջոցառումների կազմակերպիչների հետ՝ ստեղծելով անկրկնելի տպավորություն։',
+        'about.p2': 'Յուրաքանչյուր մոնոգրամ, հարսանեկան հրավիրատոմս, ոսկե դրոշմատպմամբ այցեքարտ և մենյու մշակվում է զրոյից՝ համադրելով նուրբ տառատեսակները, բարձրակարգ թղթի էսթետիկան և մինիմալիստական ճաշակը։',
+        'about.pillar1Title': 'Անհատական ձեռագիր',
+        'about.pillar1Desc': 'Ոչ մի ստանդարտ շաբլոն․ յուրաքանչյուր դիզայն ստեղծվում է բացառապես Ձեր բրենդի կամ միջոցառման համար։',
+        'about.pillar2Title': 'Նրբաճաշակ էսթետիկա',
+        'about.pillar2Desc': 'Ներդաշնակ գունապնակ և տիպոգրաֆիկա, որոնք միշտ արդիական են և շքեղ։',
+        'about.pillar3Title': 'Տպագրական և թվային պատրաստվածություն',
+        'about.pillar3Desc': 'Բարձր որակի վեկտորային, ոսկե դրոշմատպման պատրաստ և թվային ֆայլերի ամբողջական փաթեթ։',
+
+        'services.eyebrow': 'Մեր մասնագիտացումը',
+        'services.title': 'Հիմնական դիզայն ծառայություններ',
+        'services.subtitle': 'Կենտրոնացված վարպետություն մեր չորս հիմնական ուղղություններում՝ ստեղծված բրենդների, տոնակատարությունների և ռեստորանների համար։',
+        'services.orderThis': 'Պատվիրել',
+
+        'srv.logo.title': 'Լոգոների դիզայն',
+        'srv.logo.desc': 'Յուրօրինակ լոգոտիպեր, անհատական մոնոգրամներ և անժամանակ բրենդային նշաններ՝ ակնթարթային ճանաչելիության համար տպագրության և թվային հարթակներում։',
+        'srv.logo.meta': 'Վեկտոր • Մոնոգրամ • Բրենդային նշան',
+        'srv.invites.title': 'Հրավիրատոմսեր',
+        'srv.invites.desc': 'Բացառիկ հարսանեկան, միջոցառումների և VIP հրավիրատոմսեր, RSVP քարտեր, մոնոգրամային կնիքներ և թվային հրավիրատոմսեր՝ անմոռանալի տոների համար։',
+        'srv.invites.meta': 'Հարսանեկան • Միջոցառումների • VIP • Թվային',
+        'srv.cards.title': 'Այցեքարտեր և շնորհակալական բացիկներ',
+        'srv.cards.desc': 'Նրբաճաշակ, տպագրության պատրաստ այցեքարտեր և բրենդային շնորհակալական բացիկներ՝ ոսկե դրոշմատպման և մինիմալիստական ոճով։',
+        'srv.cards.meta': 'Այցեքարտեր • Շնորհակալական բացիկներ',
+        'srv.menus.title': 'Մենյուների դիզայն',
+        'srv.menus.desc': 'Էսթետիկ և հարմարավետ մենյուներ ռեստորանների, սրճարանների, լաունջների և հատուկ միջոցառումների համար՝ ընդգծելով Ձեր հաստատության բարձր կարգը։',
+        'srv.menus.meta': 'Ռեստորաններ • Սրճարաններ • Միջոցառումներ',
+
+        'portfolio.eyebrow': 'Ընտրված նախագծեր',
+        'portfolio.title': 'Պորտֆոլիո',
+        'filter.all': 'Բոլորը',
+        'pricing.eyebrow': 'Փաթեթներ և զեղչեր',
+        'pricing.title': 'Դիզայն փաթեթներ և հատուկ գներ',
+        'pricing.subtitle': 'Ընտրեք լոգոների, հրավիրատոմսերի, քարտերի և մենյուների համար նախատեսված փաթեթներից մեկը՝ հատուկ զեղչված արժեքով։',
+        'pricing.promoTag': 'Հատուկ առաջարկ',
+        'pricing.promoText': 'Մեկնարկային զեղչ — Մինչև 28% զեղչ բոլոր դիզայն փաթեթների համար',
+        'pricing.promoCta': 'Օգտվել զեղչից →',
+        'pricing.editBtn': 'Խմբագրել գները',
+        'pricing.resetBtn': 'Վերականգնել',
+        'pricing.editNotice': 'Գների խմբագրման ռեժիմն ակտիվ է․ սեղմեք ցանկացած հին կամ նոր գնի վրա՝ այն փոխելու համար։',
+        'pricing.starting': '/ նախագիծ',
+        'pricing.chooseBtn': 'Ընտրել Basic',
+        'pricing.chooseStdBtn': 'Ընտրել Standard',
+        'pricing.choosePremBtn': 'Ընտրել Premium',
+
+        'pkg.basic.tag': 'Մեկնարկային',
+        'pkg.basic.discount': 'Զեղչ 28% • -7,000 ֏',
+        'pkg.basic.name': 'Basic Փաթեթ',
+        'pkg.basic.desc': 'Իդեալական է մեկ առանձին դիզայնի համար՝ Լոգո ԿԱՄ Այցեքարտ / Բացիկ ԿԱՄ Հրավիրատոմս։',
+        'pkg.basic.f1': 'Լոգոյի 2 կոնցեպտ ԿԱՄ անհատական քարտ / հրավիրատոմս',
+        'pkg.basic.f2': 'Գունապնակի և տառատեսակների ընտրություն',
+        'pkg.basic.f3': 'Բարձր որակի վեկտորային SVG, PNG և տպագրական PDF ֆայլեր',
+        'pkg.basic.f4': '2 փոփոխության փուլ',
+
+        'pkg.standard.badge': 'Ամենապահանջվածը',
+        'pkg.standard.tag': 'Պրեմիում ընտրություն',
+        'pkg.standard.discount': 'Զեղչ 22% • -10,000 ֏',
+        'pkg.standard.name': 'Standard Փաթեթ',
+        'pkg.standard.desc': 'Ամբողջական Լոգո + Քարտեր ԿԱՄ Հարսանեկան հրավիրատոմսերի և Մենյուի փաթեթ։',
+        'pkg.standard.f1': 'Հիմնական լոգո, երկրորդական նշան և մոնոգրամ',
+        'pkg.standard.f2': 'Պրեմիում այցեքարտ և շնորհակալական բացիկ',
+        'pkg.standard.f3': 'Ռեստորանի/միջոցառման մենյու ԿԱՄ հարսանեկան հրավիրատոմս',
+        'pkg.standard.f4': 'Տպագրական ուղեցույց (ոսկե դրոշմատպում և թղթի ընտրություն)',
+        'pkg.standard.f5': '4 փոփոխության փուլ և առաջնահերթ կատարում',
+
+        'pkg.premium.tag': 'Բացառիկ փաթեթ',
+        'pkg.premium.discount': 'Զեղչ 25% • -20,000 ֏',
+        'pkg.premium.name': 'Premium Փաթեթ',
+        'pkg.premium.desc': 'Ամբողջական փաթեթ՝ Լոգո + Հրավիրատոմսեր + Այցեքարտեր/Բացիկներ + Մենյուի դիզայն։',
+        'pkg.premium.f1': 'Լոգոների ամբողջական համակարգ և մոնոգրամային կնիք',
+        'pkg.premium.f2': 'Հարսանեկան/VIP հրավիրատոմսերի ամբողջական փաթեթ (հրավեր, RSVP, ծրար)',
+        'pkg.premium.f3': 'Բիզնես այցեքարտեր և անհատական շնորհակալական բացիկներ',
+        'pkg.premium.f4': 'Բազմաէջ ռեստորանային, խմիչքների և միջոցառման մենյուների փաթեթ',
+        'pkg.premium.f5': 'Անսահմանափակ փոփոխություններ և անհատական խորհրդատվություն',
+
+        'order.eyebrow': 'Սկսել համագործակցությունը',
+        'order.title': 'Կյանքի կոչեք Ձեր տեսլականը',
+        'order.subtitle': 'Պատմեք Ձեր լոգոյի, հրավիրատոմսի, քարտի կամ մենյուի գաղափարի մասին։ 24 ժամվա ընթացքում մենք կուսումնասիրենք հայտը և կներկայացնենք անհատական առաջարկ։',
+        'order.step1Title': 'Լրացրեք հայտը',
+        'order.step1Desc': 'Ընտրեք ցանկալի ծառայությունը, բյուջեն և նկարագրեք Ձեր գաղափարը։',
+        'order.step2Title': 'Կրեատիվ կոնցեպտների մշակում',
+        'order.step2Desc': 'Մենք ստեղծում ենք անհատական դիզայն տարբերակներ՝ համահունչ Ձեր բրենդին կամ միջոցառմանը։',
+        'order.step3Title': 'Վերջնական հանձնում',
+        'order.step3Desc': 'Ստացեք տպագրության և թվային հարթակների համար պատրաստի ֆայլերը։',
+
+        'form.nameLabel': 'Անուն Ազգանուն *',
+        'form.contactLabel': 'Կոնտակտային տվյալներ (WhatsApp / Էլ․ փոստ / Հեռ․) *',
+        'form.serviceLabel': 'Դիզայնի տեսակը *',
+        'form.budgetLabel': 'Նախատեսվող բյուջե (AMD)',
+        'form.ideaLabel': 'Ձեր գաղափարի նկարագրությունը *',
+        'form.submitBtn': 'Ուղարկել պատվերը',
+        'form.successTitle': 'Շնորհակալություն պատվերի համար',
+        'form.successDesc': 'Մենք ստացել ենք Ձեր հայտը և շուտով կկապվենք Ձեզ հետ։ Կարող եք նաև ուղարկել ամփոփագիրը անմիջապես WhatsApp-ով։',
+        'form.sendWhatsApp': 'Ուղարկել WhatsApp-ով',
+        'form.newOrder': 'Նոր հայտ',
+
+        'opt.logo': 'Լոգոների դիզայն (Logo Design)',
+        'opt.invitations': 'Հրավիրատոմսեր (Հարսանեկան, միջոցառումների, VIP)',
+        'opt.cards': 'Այցեքարտեր և շնորհակալական բացիկներ',
+        'opt.menus': 'Մենյուների դիզայն (Ռեստորաններ, սրճարաններ, միջոցառումներ)',
+        'opt.custom': 'Անհատական փաթեթ (Custom Package)',
+        'opt.basic': 'Basic Փաթեթ',
+        'opt.standard': 'Standard Փաթեթ',
+        'opt.premium': 'Premium Փաթեթ',
+
+        'contact.eyebrow': 'Ուղիղ կապ',
+        'contact.title': 'Ստեղծենք միասին յուրահատուկ դիզայն',
+        'contact.subtitle': 'Կապվեք Elenoire Studio-ի հետ Instagram-ի, WhatsApp-ի կամ էլեկտրոնային փոստի միջոցով՝ հարցերի և համագործակցության համար։',
+        'modal.requestSimilar': 'Պատվիրել նմանատիպ դիզայն',
+        'footer.rights': 'Բոլոր իրավունքները պաշտպանված են։'
+      }
+    };
+
+    let currentLang = 'en';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      // Update active toggle pill styling
+      const btnEn = document.getElementById('lang-en');
+      const btnHy = document.getElementById('lang-hy');
+      if (lang === 'en') {
+        btnEn.className = 'px-2.5 py-1 rounded-full text-xs font-medium tracking-wider transition-all bg-obsidian text-ivory';
+        btnHy.className = 'px-2.5 py-1 rounded-full text-xs font-medium tracking-wider transition-all text-obsidian/70 hover:text-obsidian';
+      } else {
+        btnHy.className = 'px-2.5 py-1 rounded-full text-xs font-medium tracking-wider transition-all bg-obsidian text-ivory';
+        btnEn.className = 'px-2.5 py-1 rounded-full text-xs font-medium tracking-wider transition-all text-obsidian/70 hover:text-obsidian';
+      }
+
+      // Translate all elements with data-i18n
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang] && translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+
+      // Re-render portfolio cards in active language
+      renderPortfolio(activePortfolioFilter);
+    }
+
+    // 2. PORTFOLIO DATA & INTERACTIVE GALLERY (FOCUSED ON 4 SPECIALTIES)
+    const portfolioItems = [
+      {
+        id: 0,
+        category: 'logos',
+        serviceKey: 'Logo Design',
+        catLabel: { en: 'Logo Design', hy: 'Լոգոների դիզայն' },
+        title: 'Aurelia Couture Monogram',
+        desc: {
+          en: 'Bespoke serif wordmark and intertwined monogram emblem crafted for a contemporary luxury fashion house.',
+          hy: 'Անհատական սերիֆ լոգոտիպ և մոնոգրամ՝ ստեղծված ժամանակակից նորաձևության տան համար։'
+        },
+        deliverables: 'Primary Logo • Monogram • Vector SVG & Print Files',
+        colors: ['#111111', '#C6A87C', '#FAF8F5'],
+        bgClass: 'bg-obsidian',
+        artwork: `
+          <div class="text-center">
+            <div class="w-16 h-16 mx-auto rounded-full border border-champagne/70 flex items-center justify-center text-champagne font-serif text-2xl mb-3">A</div>
+            <p class="font-serif text-2xl tracking-[0.24em] uppercase text-ivory">Aurelia</p>
+            <p class="text-[10px] tracking-[0.32em] uppercase text-champagne mt-1.5">Haute Couture</p>
+          </div>`
+      },
+      {
+        id: 1,
+        category: 'invitations',
+        serviceKey: 'Invitations',
+        catLabel: { en: 'Invitations', hy: 'Հրավիրատոմսեր' },
+        title: 'Vespera Wedding & VIP Suite',
+        desc: {
+          en: 'Arch-die-cut ivory wedding invitation suite with champagne gold typography, RSVP card, and matching digital invite.',
+          hy: 'Կամարաձև կտրվածքով հարսանեկան հրավիրատոմսերի փաթեթ՝ ոսկեգույն տիպոգրաֆիկայով, RSVP քարտով և թվային տարբերակով։'
+        },
+        deliverables: 'Arch Invitation • RSVP Card • Digital Invite',
+        colors: ['#FAF8F5', '#C6A87C', '#7A7267'],
+        bgClass: 'bg-[#E3D9CA]',
+        artwork: `
+          <div class="w-36 h-40 rounded-t-full bg-ivory border border-champagne/60 shadow-lg p-5 flex flex-col items-center justify-center text-center">
+            <span class="text-[8px] uppercase tracking-[0.26em] text-champagneDark">You Are Invited</span>
+            <p class="font-serif italic text-xl text-obsidian mt-1.5">S &amp; D</p>
+            <span class="w-8 h-[1px] bg-champagne my-2"></span>
+            <span class="text-[8px] tracking-[0.2em] text-taupe uppercase">Private Wedding</span>
+          </div>`
+      },
+      {
+        id: 2,
+        category: 'cards',
+        serviceKey: 'Business & Thank You Cards',
+        catLabel: { en: 'Business & Thank You Cards', hy: 'Այցեքարտեր և բացիկներ' },
+        title: 'Noir & Crème Foil Card Suite',
+        desc: {
+          en: 'Champagne-foil executive business cards paired with textured ivory thank-you cards for boutique packaging.',
+          hy: 'Ոսկե դրոշմատպմամբ այցեքարտեր և նրբաճաշակ շնորհակալական բացիկներ բուտիկային փաթեթավորման համար։'
+        },
+        deliverables: 'Foil Business Cards • Thank-You Packaging Cards',
+        colors: ['#111111', '#C6A87C', '#EAE3D9'],
+        bgClass: 'bg-[#221F1D]',
+        artwork: `
+          <div class="relative w-52 h-32">
+            <div class="w-44 h-28 rounded-xl bg-ivory border border-obsidian/10 p-4 flex flex-col justify-between shadow-md -rotate-3">
+              <span class="font-serif italic text-sm text-obsidian">Thank You</span>
+              <span class="text-[8px] uppercase tracking-[0.2em] text-taupe">With Warmest Gratitude</span>
+            </div>
+            <div class="w-44 h-28 rounded-xl bg-obsidian border border-champagne/50 p-4 flex flex-col justify-between shadow-2xl absolute top-4 left-8 rotate-3">
+              <span class="font-serif italic text-champagne text-base">Noir &amp; Crème</span>
+              <span class="text-[8px] uppercase tracking-[0.22em] text-ivory/75">Executive Card</span>
+            </div>
+          </div>`
+      },
+      {
+        id: 3,
+        category: 'menus',
+        serviceKey: 'Menu Design',
+        catLabel: { en: 'Menu Design', hy: 'Մենյուների դիզայն' },
+        title: 'L’Atelier Noir Fine Dining Menu',
+        desc: {
+          en: 'Multi-course tasting menu and sommelier wine list crafted with editorial serif hierarchy for a luxury restaurant.',
+          hy: 'Բազմաճաշատեսակ համտեսման մենյու և գինիների քարտ՝ ստեղծված բարձրակարգ ռեստորանի համար։'
+        },
+        deliverables: 'Main Dining Menu • Wine List • Table Tent Cards',
+        colors: ['#FAF8F5', '#111111', '#C6A87C'],
+        bgClass: 'bg-[#EFE9E0]',
+        artwork: `
+          <div class="w-40 h-44 rounded-xl bg-ivory border border-champagne/50 p-4 flex flex-col justify-between shadow-lg">
+            <div class="text-center border-b hairline pb-2">
+              <p class="font-serif text-sm tracking-[0.18em] uppercase text-obsidian">L’Atelier Noir</p>
+              <span class="text-[7px] uppercase tracking-[0.24em] text-champagneDark">Evening Menu</span>
+            </div>
+            <div class="space-y-1.5 text-[8px] text-taupe">
+              <div class="flex justify-between"><span>Scallop Crudo</span><span class="text-obsidian">$24</span></div>
+              <div class="flex justify-between"><span>Wagyu Tenderloin</span><span class="text-obsidian">$58</span></div>
+              <div class="flex justify-between"><span>Gold Leaf Tart</span><span class="text-obsidian">$18</span></div>
+            </div>
+            <span class="text-center text-[7px] uppercase tracking-[0.2em] text-taupe">Yerevan • Paris</span>
+          </div>`
+      },
+      {
+        id: 4,
+        category: 'logos',
+        serviceKey: 'Logo Design',
+        catLabel: { en: 'Logo Design', hy: 'Լոգոների դիզայն' },
+        title: 'Ararat Botanica Emblem',
+        desc: {
+          en: 'Minimalist botanical line-art logo mark and custom wordmark designed for an organic skincare atelier.',
+          hy: 'Մինիմալիստական բուսական լոգոտիպ՝ ստեղծված օրգանական խնամքի բրենդի համար։'
+        },
+        deliverables: 'Primary Logo • Secondary Stamp • Color Guidelines',
+        colors: ['#EAE3D9', '#7A7267', '#111111'],
+        bgClass: 'bg-[#E5DDD0]',
+        artwork: `
+          <div class="w-48 h-32 rounded-2xl bg-ivory shadow-lg border border-obsidian/10 p-5 flex flex-col justify-between">
+            <div class="flex justify-between items-center">
+              <span class="text-[8px] uppercase tracking-[0.24em] text-champagneDark">Botanical Atelier</span>
+              <span class="w-2 h-2 rounded-full bg-champagne"></span>
+            </div>
+            <div>
+              <p class="font-serif text-xl text-obsidian">Ararat Botanica</p>
+              <p class="text-[9px] uppercase tracking-[0.2em] text-taupe mt-0.5">Signature Logo</p>
+            </div>
+          </div>`
+      },
+      {
+        id: 5,
+        category: 'menus',
+        serviceKey: 'Menu Design',
+        catLabel: { en: 'Menu Design', hy: 'Մենյուների դիզայն' },
+        title: 'Maison Velvet Café & Lounge',
+        desc: {
+          en: 'Artisanal coffee, pastry, and signature cocktail menu suite designed for a boutique café.',
+          hy: 'Սուրճի, աղանդերի և հեղինակային կոկտեյլների նրբաճաշակ մենյու բուտիկ սրճարանի համար։'
+        },
+        deliverables: 'Café Menu • Cocktail Card • QR Table Stand',
+        colors: ['#111111', '#EAE3D9', '#C6A87C'],
+        bgClass: 'bg-[#191816]',
+        artwork: `
+          <div class="w-40 h-44 rounded-xl bg-obsidian border border-champagne/40 p-4 flex flex-col justify-between shadow-2xl text-ivory">
+            <div class="text-center border-b hairline-light pb-2">
+              <p class="font-serif italic text-base text-champagne">Maison Velvet</p>
+              <span class="text-[7px] uppercase tracking-[0.24em] text-ivory/60">Café &amp; Lounge</span>
+            </div>
+            <div class="space-y-1.5 text-[8px] text-ivory/80">
+              <div class="flex justify-between"><span>Rose Latte</span><span class="text-champagne">$7</span></div>
+              <div class="flex justify-between"><span>Pistachio Choux</span><span class="text-champagne">$11</span></div>
+              <div class="flex justify-between"><span>Velvet Negroni</span><span class="text-champagne">$16</span></div>
+            </div>
+            <span class="text-center text-[7px] uppercase tracking-[0.2em] text-champagne/80">Artisanal Selection</span>
+          </div>`
+      },
+      {
+        id: 6,
+        category: 'invitations',
+        serviceKey: 'Invitations',
+        catLabel: { en: 'Invitations', hy: 'Հրավիրատոմսեր' },
+        title: 'Elenoire Gala VIP Pass & Invite',
+        desc: {
+          en: 'Obsidian black and champagne gold VIP soirée invitation with personalized guest monogram.',
+          hy: 'Սև և շամպայն ոսկեգույն VIP երեկոյի հրավիրատոմս՝ անհատական մոնոգրամով։'
+        },
+        deliverables: 'VIP Card • Wax-Seal Envelope • Digital Pass',
+        colors: ['#111111', '#C6A87C', '#FAF8F5'],
+        bgClass: 'bg-obsidian',
+        artwork: `
+          <div class="w-44 h-36 rounded-2xl bg-charcoal border border-champagne/60 p-5 flex flex-col justify-between text-center shadow-2xl">
+            <span class="text-[8px] uppercase tracking-[0.28em] text-champagne">VIP Invitation</span>
+            <p class="font-serif text-xl tracking-[0.16em] uppercase text-ivory">Private Gala</p>
+            <span class="text-[8px] uppercase tracking-[0.22em] text-ivory/65">Admit One • Black Tie</span>
+          </div>`
+      },
+      {
+        id: 7,
+        category: 'cards',
+        serviceKey: 'Business & Thank You Cards',
+        catLabel: { en: 'Business & Thank You Cards', hy: 'Այցեքարտեր և բացիկներ' },
+        title: 'Kallos Studio Stationery Cards',
+        desc: {
+          en: 'Minimalist cotton-paper business cards and client appreciation notes with blind debossing.',
+          hy: 'Մինիմալիստական բիզնես այցեքարտեր և հաճախորդների շնորհակալական քարտեր։'
+        },
+        deliverables: 'Executive Business Cards • Thank-You Note Cards',
+        colors: ['#FAF8F5', '#111111', '#7A7267'],
+        bgClass: 'bg-[#E6DFD5]',
+        artwork: `
+          <div class="w-48 h-32 rounded-2xl bg-ivory p-5 flex flex-col justify-between shadow-xl border border-obsidian/10">
+            <div class="flex items-center justify-between">
+              <span class="font-serif text-lg tracking-[0.2em] uppercase text-obsidian">Kallos</span>
+              <span class="w-5 h-5 border border-obsidian flex items-center justify-center text-[9px] font-serif">K</span>
+            </div>
+            <p class="text-[9px] uppercase tracking-[0.2em] text-taupe">Architect &amp; Founder</p>
+          </div>`
+      }
+    ];
+
+    let activePortfolioFilter = 'all';
+
+    function renderPortfolio(filter = 'all') {
+      activePortfolioFilter = filter;
+      const grid = document.getElementById('portfolio-grid');
+      const filtered = filter === 'all' ? portfolioItems : portfolioItems.filter(item => item.category === filter);
+
+      grid.innerHTML = filtered.map(item => `
+        <article onclick="openPortfolioModal(${item.id})" class="cursor-pointer group rounded-2xl bg-ivory border hairline overflow-hidden studio-card">
+          <div class="aspect-[4/3] ${item.bgClass} p-6 flex items-center justify-center relative overflow-hidden">
+            <div class="transform transition-transform duration-500 group-hover:scale-105">
+              ${item.artwork}
+            </div>
+            <span class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-ivory/90 backdrop-blur-sm text-[10px] uppercase tracking-[0.16em] text-obsidian opacity-0 group-hover:opacity-100 transition-opacity">
+              ${currentLang === 'hy' ? 'Դիտել մանրամասն' : 'View Project'}
+            </span>
+          </div>
+          <div class="p-5 flex items-center justify-between">
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.16em] text-champagneDark font-medium">${item.catLabel[currentLang]}</p>
+              <h3 class="font-serif text-xl text-obsidian mt-0.5">${item.title}</h3>
+            </div>
+            <span class="w-9 h-9 rounded-full border hairline flex items-center justify-center text-xs text-obsidian group-hover:bg-obsidian group-hover:text-ivory transition-colors">
+              ↗
+            </span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Filter click handlers
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] font-medium bg-ivory border hairline text-obsidian/75 hover:border-obsidian transition-all';
+        });
+        btn.className = 'filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] font-medium bg-obsidian text-ivory transition-all';
+        renderPortfolio(btn.getAttribute('data-filter'));
+      });
+    });
+
+    // Initial portfolio render
+    renderPortfolio('all');
+
+    // Lightbox Modal Controls
+    function openPortfolioModal(id) {
+      const item = portfolioItems.find(p => p.id === id);
+      if (!item) return;
+
+      const modal = document.getElementById('portfolio-modal');
+      const visual = document.getElementById('modal-visual');
+      visual.className = `h-64 sm:h-72 ${item.bgClass} flex items-center justify-center p-8 relative`;
+      visual.innerHTML = item.artwork;
+
+      document.getElementById('modal-category').textContent = item.catLabel[currentLang];
+      document.getElementById('modal-title').textContent = item.title;
+      document.getElementById('modal-desc').textContent = item.desc[currentLang];
+      document.getElementById('modal-deliverables').textContent = item.deliverables;
+
+      document.getElementById('modal-swatches').innerHTML = item.colors.map(hex => `
+        <span class="w-5 h-5 rounded-full border border-obsidian/15 shadow-inner" style="background-color: ${hex}" title="${hex}"></span>
+      `).join('');
+
+      document.getElementById('modal-order-btn').onclick = () => {
+        closePortfolioModal();
+        selectServiceAndScroll(item.serviceKey, `Inspired by portfolio project: ${item.title}`);
+      };
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closePortfolioModal() {
+      const modal = document.getElementById('portfolio-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('portfolio-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'portfolio-modal') closePortfolioModal();
+    });
+
+    // 3. EDITABLE PRICING ENGINE (PERSISTS IN LOCALSTORAGE)
+    const defaultPrices = {
+      origBasic: '25,000 ֏',
+      basic: '18,000 ֏',
+      origStandard: '45,000 ֏',
+      standard: '35,000 ֏',
+      origPremium: '80,000 ֏',
+      premium: '60,000 ֏'
+    };
+
+    let isEditingPrices = false;
+
+    function loadSavedPrices() {
+      try {
+        const saved = JSON.parse(localStorage.getItem('elenoire_prices_amd'));
+        if (saved) {
+          if (saved.origBasic) document.getElementById('orig-basic').textContent = saved.origBasic;
+          if (saved.basic) document.getElementById('price-basic').textContent = saved.basic;
+          if (saved.origStandard) document.getElementById('orig-standard').textContent = saved.origStandard;
+          if (saved.standard) document.getElementById('price-standard').textContent = saved.standard;
+          if (saved.origPremium) document.getElementById('orig-premium').textContent = saved.origPremium;
+          if (saved.premium) document.getElementById('price-premium').textContent = saved.premium;
+        }
+      } catch (e) {
+        // Fallback silently if localStorage restricted
+      }
+    }
+
+    function saveCurrentPrices() {
+      try {
+        const current = {
+          origBasic: document.getElementById('orig-basic').textContent.trim(),
+          basic: document.getElementById('price-basic').textContent.trim(),
+          origStandard: document.getElementById('orig-standard').textContent.trim(),
+          standard: document.getElementById('price-standard').textContent.trim(),
+          origPremium: document.getElementById('orig-premium').textContent.trim(),
+          premium: document.getElementById('price-premium').textContent.trim()
+        };
+        localStorage.setItem('elenoire_prices_amd', JSON.stringify(current));
+      } catch (e) {}
+    }
+
+    function togglePriceEditMode() {
+      isEditingPrices = !isEditingPrices;
+      const priceEls = document.querySelectorAll('.price-value');
+      const banner = document.getElementById('edit-mode-banner');
+      const resetBtn = document.getElementById('reset-prices-btn');
+      const label = document.getElementById('edit-prices-label');
+
+      priceEls.forEach(el => {
+        el.setAttribute('contenteditable', isEditingPrices ? 'true' : 'false');
+        if (isEditingPrices) {
+          el.classList.add('price-editable-active');
+        } else {
+          el.classList.remove('price-editable-active');
+        }
+      });
+
+      if (isEditingPrices) {
+        banner.classList.remove('hidden');
+        resetBtn.classList.remove('hidden');
+        label.textContent = currentLang === 'hy' ? 'Պահպանել գները' : 'Save Prices';
+        document.getElementById('price-basic').focus();
+      } else {
+        banner.classList.add('hidden');
+        resetBtn.classList.add('hidden');
+        label.textContent = translations[currentLang]['pricing.editBtn'];
+        saveCurrentPrices();
+      }
+    }
+
+    function resetDefaultPrices() {
+      document.getElementById('orig-basic').textContent = defaultPrices.origBasic;
+      document.getElementById('price-basic').textContent = defaultPrices.basic;
+      document.getElementById('orig-standard').textContent = defaultPrices.origStandard;
+      document.getElementById('price-standard').textContent = defaultPrices.standard;
+      document.getElementById('orig-premium').textContent = defaultPrices.origPremium;
+      document.getElementById('price-premium').textContent = defaultPrices.premium;
+      saveCurrentPrices();
+    }
+
+    document.querySelectorAll('.price-value').forEach(el => {
+      el.addEventListener('input', saveCurrentPrices);
+      el.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          togglePriceEditMode();
+        }
+      });
+    });
+
+    loadSavedPrices();
+
+    // 4. SEAMLESS ORDER SELECTION & FORM HANDLING
+    function selectServiceAndScroll(serviceName, notePrefill = '') {
+      const select = document.getElementById('order-service');
+      const ideaInput = document.getElementById('order-idea');
+      select.value = serviceName;
+      if (notePrefill && !ideaInput.value.trim()) {
+        ideaInput.value = notePrefill;
+      }
+      resetOrderForm(false);
+      document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => document.getElementById('order-name').focus(), 600);
+    }
+
+    function choosePackage(packageName, priceElementId) {
+      const priceText = document.getElementById(priceElementId).textContent.trim();
+      const select = document.getElementById('order-service');
+      const budgetSelect = document.getElementById('order-budget');
+      select.value = packageName;
+
+      // Match closest AMD budget tier automatically
+      const numericPrice = parseInt(priceText.replace(/[^\d]/g, ''), 10) || 0;
+      if (numericPrice <= 25000) {
+        budgetSelect.value = '15,000 – 25,000 ֏';
+      } else if (numericPrice <= 45000) {
+        budgetSelect.value = '25,000 – 45,000 ֏';
+      } else if (numericPrice <= 70000) {
+        budgetSelect.value = '45,000 – 70,000 ֏';
+      } else {
+        budgetSelect.value = '70,000+ ֏';
+      }
+
+      resetOrderForm(false);
+      document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => document.getElementById('order-name').focus(), 600);
+    }
+
+    const orderForm = document.getElementById('order-form');
+    orderForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('order-name').value.trim();
+      const contact = document.getElementById('order-contact').value.trim();
+      const service = document.getElementById('order-service').value;
+      const budget = document.getElementById('order-budget').value.trim() || '15,000 – 25,000 ֏';
+      const idea = document.getElementById('order-idea').value.trim();
+      const errorBox = document.getElementById('form-error');
+
+      if (!name || !contact || !idea) {
+        errorBox.classList.remove('hidden');
+        return;
+      }
+      errorBox.classList.add('hidden');
+
+      // Populate confirmation summary
+      const summaryBox = document.getElementById('order-summary-box');
+      summaryBox.innerHTML = `
+        <p><strong>Client:</strong> ${escapeHtml(name)}</p>
+        <p><strong>Contact:</strong> ${escapeHtml(contact)}</p>
+        <p><strong>Service:</strong> ${escapeHtml(service)}</p>
+        <p><strong>Budget:</strong> ${escapeHtml(budget)}</p>
+        <p><strong>Brief:</strong> ${escapeHtml(idea)}</p>
+      `;
+
+      // Configure WhatsApp direct link with pre-filled order brief to +37498644541
+      const waMessage = encodeURIComponent(
+        `Hello Elenoire Studio! New Design Order:\n• Name: ${name}\n• Contact: ${contact}\n• Service: ${service}\n• Budget: ${budget}\n• Idea: ${idea}`
+      );
+      document.getElementById('send-whatsapp-order').href = `https://wa.me/37498644541?text=${waMessage}`;
+
+      orderForm.classList.add('hidden');
+      document.getElementById('order-success').classList.remove('hidden');
+    });
+
+    function resetOrderForm(clearFields = true) {
+      if (clearFields) orderForm.reset();
+      document.getElementById('form-error').classList.add('hidden');
+      orderForm.classList.remove('hidden');
+      document.getElementById('order-success').classList.add('hidden');
+    }
+
+    function escapeHtml(str) {
+      const div = document.createElement('div');
+      div.textContent = str;
+      return div.innerHTML;
+    }
+
+    // 5. COPY EMAIL TO CLIPBOARD (IFRAME SAFE)
+    function copyStudioEmail() {
+      const email = 'elenoirestudio@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+      } catch (err) {}
+      document.body.removeChild(tempInput);
+
+      const toast = document.getElementById('copy-toast');
+      toast.textContent = currentLang === 'hy'
+        ? 'Էլ․ հասցեն պատճենվեց՝ elenoirestudio@gmail.com'
+        : 'Email address copied to clipboard: elenoirestudio@gmail.com';
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3500);
+    }
+
+    // 6. MOBILE MENU & SCROLL REVEAL ANIMATIONS
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    // IntersectionObserver for luxury reveal animations
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+  </script>
+</body>
+</html>
